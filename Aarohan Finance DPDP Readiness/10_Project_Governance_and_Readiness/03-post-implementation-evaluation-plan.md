@@ -5,7 +5,7 @@
 **Status:** Evaluation Criteria + Phase A Simulated Baseline on 100% Synthetic Data (No Production Analytics Executed)
 
 > [!IMPORTANT]
-> **Analytics boundary (v1.1, `DEC-09` / `CHG-04`):** This document defines post-go-live evaluation KPIs per BABOK® v3 (*Solution Evaluation*). A **simulated baseline** for `KPI-01`–`KPI-06` is computed in `06_Analytics_Workstream/` on **100% synthetic / fictional data only** (SQLite queries in `sql/02_kpi_queries.sql`, formula-driven `excel/Aarohan_DPDP_KPI_Analysis_Workbook.xlsx`, results in `outputs/KPI_RESULTS.md`). **No production data, real borrower data or real-lender performance is represented; the simulated results are not evidence of any real lender's compliance or control effectiveness.** The Power BI dashboard is not included in Phase A and remains for the portfolio owner to build.
+> **Analytics boundary (v1.2, `CHG-05`):** This document defines post-go-live evaluation KPIs per BABOK® v3 (*Solution Evaluation*). A **simulated baseline** for `KPI-01`–`KPI-06` is computed in `06_Analytics_Workstream/` on **100% synthetic / fictional data only** (5 CSV tables, 6 simple KPI SELECT/JOIN/GROUP BY queries in `sql/02_kpi_queries.sql`, formula-driven `excel/Aarohan_DPDP_KPI_Summary.xlsx`, 3 sheets: Raw_Data, Summary, Charts). **No production data, real borrower data or real-lender performance is represented; the simulated results are not evidence of any real lender's compliance or control effectiveness.** The Power BI dashboard is not included in this minimal package and remains for the portfolio owner to build.
 
 ---
 
@@ -24,15 +24,15 @@
 
 ## Phase A Simulated Baseline (`KPI-01` – `KPI-06`)
 
-Computed on the 100% synthetic dataset (`06_Analytics_Workstream/data/`; snapshot 2026-12-15; onboarding measurement window 2026-01-01 to 2026-11-30). Full detail: `06_Analytics_Workstream/outputs/KPI_RESULTS.md`.
+Computed on the 100% synthetic minimal dataset (`06_Analytics_Workstream/data/`; 5 CSV tables; snapshot 2026-12-15; onboarding measurement window 2026-01-01 to 2026-11-30). KPI results verified against the minimal fresher package.
 
 | KPI ID | Simulated Result | Target | Status |
 |---|---|---|---|
-| `KPI-01` | 96.23% (2,502 / 2,600 compliant onboarding flows) | 100% | NOT MET |
+| `KPI-01` | 96.23% (2,502 / 2,600 compliant onboarding flows, adult only) | 100% | NOT MET |
 | `KPI-02` | 98.33% (177 / 180 withdrawals ≤60s) | 99% | NOT MET |
 | `KPI-03` | 90.49% (1,303 / 1,440 closed tickets ≤15 business days) | >=90% | MET |
 | `KPI-04` | 0 premature statutory / legal-hold deletions | 0 | MET |
-| `KPI-05` | 0 minor PII records persisted | 0 | MET |
+| `KPI-05` | 0 minor PII records persisted (adult-only gate, aggregates only) | 0 | MET |
 | `KPI-06` | 62.50% active LSPs pass gate (5 / 8); drills 2 / 2 PASS | 100% | NOT MET |
 
 **Reading note (simulated):** `KPI-03` meets overall while its `DPDP_RULE14` segment is 89.02% (below target); `KPI-06` misses because `LSP-05` (published details stale), `LSP-06` (DPA expired) and `LSP-07` (DLA evidence pending) are blocked. All results are **simulated scenario outputs on synthetic data** — not real borrower data, not real-lender performance. Retention periods are illustrative configuration (`LQ-03`); `P01`/`P02` lawful-ground positions remain pending (`LQ-01`) and are not counted as consent receipts. 24/24 SQL data-quality checks pass on the synthetic dataset.
