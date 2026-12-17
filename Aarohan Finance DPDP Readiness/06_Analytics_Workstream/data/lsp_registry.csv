@@ -1,0 +1,9 @@
+lsp_id,lsp_name,active_flag,dpa_status,dla_reporting_evidence,published_details_current,gate_pass,gate_reason
+LSP-01,Vridhi FinServe,1,VALID,VERIFIED,YES,1,PASS
+LSP-02,Nexa Loan Assist,1,VALID,VERIFIED,YES,1,PASS
+LSP-03,Pragati Credit Desk,1,VALID,VERIFIED,YES,1,PASS
+LSP-04,Sahayak Digital Partners,1,VALID,VERIFIED,YES,1,PASS
+LSP-05,Udyam Lending Partner,1,VALID,VERIFIED,NO,0,PUBLISHED_DETAILS_NOT_CURRENT
+LSP-06,Setu Finance Connect,1,EXPIRED,VERIFIED,YES,0,DPA_NOT_VALID
+LSP-07,Arunodaya Finserv,1,VALID,PENDING,YES,0,DLA_EVIDENCE_NOT_VERIFIED
+LSP-08,Kiran Loan Marketplace,1,VALID,VERIFIED,YES,1,PASS
