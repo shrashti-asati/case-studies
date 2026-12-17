@@ -1,0 +1,33 @@
+RTM_ID,Business_Need,Reg_Control,Gap_ID,Business_Req,Functional_Or_NFR,Business_Rule,User_Story,Solution_Component,UAT_Test_Case,Priority,Owner_Role,Status
+RTM-01,BN-01,REG-01,GAP-01,BR-01,FR-01,BRL-01,US-01,SOL-01,TC-01,Must Have,STK-02,Portfolio Baseline - Pending Stakeholder / Legal Review
+RTM-02,BN-01,REG-03,GAP-01,BR-01,FR-02;NFR-08;NFR-10,BRL-01,US-01,SOL-01,TC-02,Must Have,STK-02,Portfolio Baseline - Pending Stakeholder / Legal Review
+RTM-03,BN-01,REG-03,GAP-03,BR-01,FR-03,BRL-02,US-02,SOL-01,TC-03,Must Have,STK-02,Portfolio Baseline - Pending Stakeholder / Legal Review
+RTM-04,BN-01,REG-02,GAP-02,BR-02,FR-04;NFR-04;NFR-09,BRL-02;BRL-03,US-03,SOL-01,TC-04,Must Have,STK-05,Portfolio Baseline - Pending Stakeholder / Legal Review
+RTM-05,BN-01,REG-02,GAP-02,BR-02,FR-05;NFR-03,BRL-03;BRL-04,US-04,SOL-01,TC-05,Must Have,STK-05,Portfolio Baseline - Pending Stakeholder / Legal Review
+RTM-06,BN-02,REG-04,GAP-03,BR-02,FR-07,BRL-05,US-04,SOL-02,TC-06,Should Have,STK-06,Portfolio Baseline - Pending Stakeholder / Legal Review
+RTM-07,BN-05,REG-14,GAP-07,BR-03,FR-06,BRL-14,US-05,SOL-01,TC-07,Must Have,STK-07,Portfolio Baseline - Pending Stakeholder / Legal Review
+RTM-08,BN-05,REG-14,GAP-07,BR-03,FR-06,BRL-14,US-05,SOL-01,TC-08,Must Have,STK-07,Portfolio Baseline - Pending Stakeholder / Legal Review
+RTM-09,BN-03,REG-05,GAP-04,BR-04,FR-08,BRL-06;BRL-07,US-06,SOL-03,TC-09,Must Have,STK-08,Portfolio Baseline - Pending Stakeholder / Legal Review
+RTM-10,BN-03,REG-06,GAP-04,BR-04,FR-10,BRL-08,US-07,SOL-03,TC-10,Must Have,STK-08,Portfolio Baseline - Pending Stakeholder / Legal Review
+RTM-11,BN-03,REG-07,GAP-04,BR-04,FR-11,BRL-06,US-08,SOL-03,TC-11,Must Have,STK-08,Portfolio Baseline - Pending Stakeholder / Legal Review
+RTM-12,BN-03,REG-08,GAP-05,BR-05,FR-09,BRL-12,US-09,SOL-03,TC-12,Must Have,STK-08,Portfolio Baseline - Pending Stakeholder / Legal Review
+RTM-13,BN-04,REG-09,GAP-06,BR-06,FR-12,BRL-09,US-10,SOL-04,TC-13,Must Have,STK-03,Portfolio Baseline - Pending Stakeholder / Legal Review
+RTM-14,BN-04,REG-10,GAP-06,BR-06,FR-12;FR-13,BRL-10,US-10,SOL-04,TC-14,Must Have,STK-03,Portfolio Baseline - Pending Stakeholder / Legal Review
+RTM-15,BN-04,REG-09,GAP-06,BR-06,FR-13;FR-14,BRL-11,US-11,SOL-04,TC-15,Must Have,STK-05,Portfolio Baseline - Pending Stakeholder / Legal Review
+RTM-16,BN-06,REG-11,GAP-08,BR-07,FR-15;NFR-01,BRL-18,US-12,SOL-05,TC-16,Must Have,STK-04,Portfolio Baseline - Pending Stakeholder / Legal Review
+RTM-17,BN-06,REG-11,GAP-08,BR-07,FR-15;NFR-02,BRL-18,US-12,SOL-05,TC-17,Must Have,STK-04,Portfolio Baseline - Pending Stakeholder / Legal Review
+RTM-18,BN-06,REG-17,GAP-09,BR-07,FR-17;NFR-05;NFR-06,BRL-16,US-12,SOL-05,TC-18,Must Have,STK-04,Portfolio Baseline - Pending Stakeholder / Legal Review
+RTM-19,BN-07,REG-12;REG-13,GAP-10,BR-08,FR-16;NFR-03,BRL-13,US-13,SOL-07,TC-19,Must Have,STK-04,Portfolio Baseline - Pending Stakeholder / Legal Review
+RTM-20,BN-07,REG-12,GAP-10,BR-08,FR-16,BRL-13,US-13,SOL-07,TC-20,Must Have,STK-02,Portfolio Baseline - Pending Stakeholder / Legal Review
+RTM-21,BN-08,REG-15,GAP-11,BR-09,FR-18,BRL-15,US-14,SOL-06,TC-21,Must Have,STK-10,Portfolio Baseline - Pending Stakeholder / Legal Review
+RTM-22,BN-08,REG-16,GAP-11,BR-09,FR-20;NFR-07,BRL-15,US-14,SOL-06,TC-22,Must Have,STK-05,Portfolio Baseline - Pending Stakeholder / Legal Review
+RTM-23,BN-08,REG-18,GAP-12,BR-10,FR-21;NFR-10,BRL-17,US-16,SOL-08,TC-23,Should Have,STK-02,Portfolio Baseline - Pending Stakeholder / Legal Review
+RTM-24,BN-08,REG-08,GAP-12,BR-10,FR-22,BRL-19,US-17,SOL-08,TC-24,Must Have,STK-02,Portfolio Baseline - Pending Stakeholder / Legal Review
+RTM-25,BN-08,REG-15,GAP-11,BR-09,FR-19,BRL-15,US-15,SOL-06,TC-25,Must Have,STK-07,Portfolio Baseline - Pending Stakeholder / Legal Review
+RTM-26,BN-01;BN-08,REG-01;REG-08,GAP-01;GAP-12,BR-01;BR-10,NFR-08,BRL-01,US-18,SOL-01;SOL-03,TC-26,Must Have,STK-09,Portfolio Baseline - Pending Stakeholder / Legal Review
+RTM-27,BN-09,REG-19,GAP-13,BR-11,FR-23,BRL-20,US-19,SOL-01;SOL-06,TC-27,Must Have,STK-02 / STK-05 / STK-10,Portfolio Baseline - Pending Stakeholder / Legal Review
+RTM-28,BN-09,REG-19,GAP-13,BR-11,FR-24,BRL-20,US-20,SOL-01;SOL-06,TC-29,Must Have,STK-02 / STK-05 / STK-10,Portfolio Baseline - Pending Stakeholder / Legal Review
+RTM-29,BN-09,REG-19,GAP-13,BR-11,FR-25,BRL-20,US-21,SOL-01;SOL-06,TC-30,Must Have,STK-02 / STK-05 / STK-10,Portfolio Baseline - Pending Stakeholder / Legal Review
+RTM-30,BN-09,REG-19,GAP-13,BR-11,FR-26,BRL-20,US-22,SOL-06;SOL-08,TC-28,Must Have,STK-02 / STK-05 / STK-10,Portfolio Baseline - Pending Stakeholder / Legal Review
+RTM-31,BN-09,REG-19,GAP-13,BR-11,FR-27,BRL-20,US-23,SOL-06;SOL-08,TC-31,Must Have,STK-02 / STK-05 / STK-10,Portfolio Baseline - Pending Stakeholder / Legal Review
+RTM-32,BN-09,REG-19,GAP-13,BR-11,FR-28,BRL-20,US-24,SOL-03;SOL-06;SOL-08,TC-32,Must Have,STK-02 / STK-05 / STK-10,Portfolio Baseline - Pending Stakeholder / Legal Review
