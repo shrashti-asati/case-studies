@@ -1,0 +1,14 @@
+﻿Deliverable / Activity,BA Lead,STK-01 CRO,STK-02 Privacy,STK-03 Legal,STK-04 CISO,STK-05 IT,STK-06 Architect,STK-07 Ops,STK-08 GRO,STK-09 QA,STK-10 External Providers,STK-11 Borrower Cohort,STK-12 Board Committee
+"Project charter, objectives and scope",R,A,C,C,C,C,I,I,I,I,I,I,I
+Regulatory inventory and applicability assessment,R,I,A,C,C,I,C,I,I,I,I,I,I
+"Discovery plan, AS-IS and gap analysis",R,I,A,C,C,C,C,C,C,I,C,C,I
+BRD and business outcomes,R,A,C,C,I,C,I,C,C,I,I,C,I
+"FRD, NFR and acceptance criteria",R,I,C,C,C,A,C,C,C,C,C,C,I
+Legal interpretation and lawful-basis decisions,R,I,C,A,C,I,I,C,C,I,C,I,I
+Security controls and incident response design,R,I,C,C,A,C,C,I,I,C,C,I,I
+Solution architecture and data-flow design,R,I,C,C,C,A,R,C,C,I,C,I,I
+Stakeholder and operating-model design,R,A,C,C,C,C,C,C,C,I,C,C,I
+"UAT strategy, scenarios and traceability",R,I,C,C,C,C,I,C,C,A,I,C,I
+UAT execution and business acceptance,C,C,C,C,C,C,I,A,C,R,I,C,I
+Implementation planning and operational readiness,R,A,C,C,C,R,C,R,R,C,C,I,I
+Post-implementation measurement and review,R,A,C,C,C,C,I,R,R,C,C,C,I
