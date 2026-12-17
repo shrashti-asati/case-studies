@@ -1,0 +1,5 @@
+purpose_code,purpose_name,dpdp_reference,consent_backed_flag,optional_flag,default_off_flag,notes
+P01_LOAN_ORIGINATION_KYC,Loan origination & KYC,Sec. 5 / Sec. 6,0,0,0,Lawful ground pending purpose-wise matrix (LQ-01); not counted as consent receipt
+P02_CREDIT_BUREAU_CHECK,Credit bureau check,Sec. 5 / Sec. 6,0,0,0,Lawful ground pending validation (LQ-01); CICRA duties assessed separately
+P03_MARKETING_PROMO,Marketing & promotional communications,Sec. 6(1) / Rule 8(3),1,1,1,Optional consent-backed purpose; default toggle OFF
+P04_PARTNER_CROSS_SELL,Partner / third-party cross-sell,Sec. 6(1),1,1,1,Optional consent-backed purpose; default toggle OFF

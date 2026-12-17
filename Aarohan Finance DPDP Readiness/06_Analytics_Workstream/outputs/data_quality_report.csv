@@ -1,0 +1,25 @@
+check_id,category,check_name,violations,expected,status
+DQ-01,uniqueness,Duplicate application_id in fact_applications,0,0,PASS
+DQ-02,uniqueness,Duplicate consent_event_id in fact_consent_events,0,0,PASS
+DQ-03,uniqueness,Duplicate withdrawal_id in fact_consent_withdrawals,0,0,PASS
+DQ-04,uniqueness,Duplicate ticket_id in fact_tickets,0,0,PASS
+DQ-05,uniqueness,Duplicate record_id in fact_retention_records,0,0,PASS
+DQ-06,uniqueness,Duplicate lead_id in fact_leads,0,0,PASS
+DQ-07,uniqueness,"Duplicate (event_date, channel) in fact_age_gate_events",0,0,PASS
+DQ-10,referential_integrity,Consent events referencing unknown application_id,0,0,PASS
+DQ-11,referential_integrity,Withdrawals referencing missing or non-WITHDRAW consent event,0,0,PASS
+DQ-12,referential_integrity,Applications referencing unknown channel,0,0,PASS
+DQ-13,referential_integrity,Applications referencing unknown lsp_id,0,0,PASS
+DQ-14,referential_integrity,Tickets referencing borrower not present in fact_applications,0,0,PASS
+DQ-15,referential_integrity,LSP registry rows missing from dim_lsp,0,0,PASS
+DQ-16,referential_integrity,Consent events referencing unknown purpose_code,0,0,PASS
+DQ-17,referential_integrity,Leads referencing unknown channel,0,0,PASS
+DQ-20,validation_control,Tickets closed before opened,0,0,PASS
+DQ-21,validation_control,Age-gate rows where checks_total <> adult_passed + minor_rejected,0,0,PASS
+DQ-22,validation_control,Applications outside measurement window (2026-01-01 to 2026-11-30),0,0,PASS
+DQ-23,validation_control,Incident notification timestamp earlier than detection,0,0,PASS
+DQ-24,validation_control,Withdrawals where withdrawal timestamp is missing,0,0,PASS
+DQ-25,validation_control,Retention records purged before expiry or while on legal hold (control exception count),0,0,PASS
+DQ-26,validation_control,Leads purged before 180-day purge due date (control exception count),0,0,PASS
+DQ-27,validation_control,Negative or zero counts in age-gate aggregates,0,0,PASS
+DQ-28,validation_control,Business dates missing from dim_date calendar,0,0,PASS

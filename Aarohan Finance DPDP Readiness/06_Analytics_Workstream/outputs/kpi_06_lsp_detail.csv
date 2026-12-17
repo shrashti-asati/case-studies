@@ -1,0 +1,9 @@
+lsp_id,lsp_name,city,active_flag,dpa_status,dpa_expiry_date,dla_reporting_evidence,published_details_current,published_details_updated_date,india_storage_attested,banned_mobile_permissions_requested,api_calls_last_30d,gate_result,gate_reason,notes
+LSP-05,Udyam Lending Partner,Indore,1,VALID,2027-06-30,VERIFIED,NO,2026-09-12,YES,0,5380,BLOCKED,PUBLISHED_DETAILS_NOT_CURRENT,Published partner details stale (>7 days)
+LSP-06,Setu Finance Connect,Jaipur,1,EXPIRED,2026-10-31,VERIFIED,YES,2026-11-15,YES,0,4710,BLOCKED,DPA_NOT_VALID,DPA expired 2026-10-31
+LSP-07,Arunodaya Finserv,Delhi,1,VALID,2027-09-04,PENDING,YES,2026-11-25,YES,0,3120,BLOCKED,DLA_EVIDENCE_NOT_VERIFIED,RE-submitted DLA reporting evidence pending verification
+LSP-01,Vridhi FinServe,Mumbai,1,VALID,2027-03-09,VERIFIED,YES,2026-11-28,YES,0,12450,PASS,PASS,Compliant
+LSP-02,Nexa Loan Assist,Pune,1,VALID,2027-04-01,VERIFIED,YES,2026-12-02,YES,0,9820,PASS,PASS,Compliant
+LSP-03,Pragati Credit Desk,Nagpur,1,VALID,2027-05-14,VERIFIED,YES,2026-11-20,YES,0,7640,PASS,PASS,Compliant
+LSP-04,Sahayak Digital Partners,Nashik,1,VALID,2027-06-19,VERIFIED,YES,2026-12-05,YES,0,6210,PASS,PASS,Compliant
+LSP-08,Kiran Loan Marketplace,Bengaluru,1,VALID,2027-10-17,VERIFIED,YES,2026-12-08,YES,0,2870,PASS,PASS,Compliant

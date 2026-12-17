@@ -1,0 +1,3 @@
+purpose_code,purpose_name,consent_backed_flag,eligible_applications,grants,optin_rate_pct,withdrawals,withdrawal_rate_of_grants_pct
+P03_MARKETING_PROMO,Marketing & promotional communications,1,2600,893,34.35,123,13.77
+P04_PARTNER_CROSS_SELL,Partner / third-party cross-sell,1,2600,486,18.69,57,11.73

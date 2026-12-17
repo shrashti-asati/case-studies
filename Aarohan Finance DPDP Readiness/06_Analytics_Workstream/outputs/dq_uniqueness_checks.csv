@@ -1,0 +1,8 @@
+check_id,check_name,violations,expected,status
+DQ-01,Duplicate application_id in fact_applications,0,0,PASS
+DQ-02,Duplicate consent_event_id in fact_consent_events,0,0,PASS
+DQ-03,Duplicate withdrawal_id in fact_consent_withdrawals,0,0,PASS
+DQ-04,Duplicate ticket_id in fact_tickets,0,0,PASS
+DQ-05,Duplicate record_id in fact_retention_records,0,0,PASS
+DQ-06,Duplicate lead_id in fact_leads,0,0,PASS
+DQ-07,"Duplicate (event_date, channel) in fact_age_gate_events",0,0,PASS

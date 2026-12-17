@@ -1,0 +1,7 @@
+kpi_id,kpi_name,metric_definition,metric_value,unit,target_value,status,linked_br,owner_role
+KPI-01,Rule 3 Notice & Consent Receipt Coverage,Percent of onboarding flows with valid consent_id & notice_version_id shown before PII persistence,96.23,%,100.0,NOT MET,"BR-01, BR-02",STK-02
+KPI-02,Opt-Out Propagation Latency,Percent of withdrawals propagated to CRM and LSP webhook acknowledgement within 60 seconds,98.33,%,99.0,NOT MET,BR-02,STK-05
+KPI-03,DSAR & Grievance SLA Adherence,Percent of closed tickets resolved within the 15-business-day internal service target,90.49,%,90.0,MET,"BR-04, BR-05",STK-08
+KPI-04,Statutory Retention Integrity,Premature statutory / legal-hold deletions (count) - target zero,0,records,0,MET,BR-06,STK-03
+KPI-05,Adult-Only Eligibility Gate Effectiveness,Minor PII records persisted to CRM/LOS (count) - target zero,0,records,0,MET,BR-03,STK-07
+KPI-06,LSP Gate & Breach Drill Readiness,Percent of active LSPs passing DPA / DLA evidence / published-details gate (drills: 2/2 PASS),62.5,%,100.0,NOT MET,"BR-08, BR-09","STK-04, STK-10"

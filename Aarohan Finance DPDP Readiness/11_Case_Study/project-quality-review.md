@@ -24,7 +24,7 @@ The documentation is organised into nine workstreams: project governance, stakeh
 | UAT test design | 32 test cases (`TC-01`–`TC-32`) | All test cases remain `Not Executed` |
 | UAT reference integrity | All test IDs cross-reference the RTM; no orphan test references found in the document-level check | Does not prove test sufficiency or control effectiveness |
 | UAT execution and defects | Execution log template and test-evidence folder provided | No executed tests, observed results, execution-derived defects or sign-off |
-| Analytics scope | Separate student scope / requirement map | Excel / SQL / Power BI outputs are not included or claimed as completed |
+| Analytics workstream | Phase A deliverables in `06_Analytics_Workstream/` (synthetic dataset, SQLite schema / KPI / data-quality SQL, formula-driven Excel KPI workbook, outputs, scripts) | Simulated KPIs on 100% synthetic data only; Power BI dashboard not included; no real borrower data or real-lender performance claim |
 
 ## 4. Legal and regulatory review points
 
@@ -44,7 +44,7 @@ These instruments do not automatically apply to the fictional AFL. Entity catego
 1. Validate current official law / regulatory instruments and each applicability proposition with qualified counsel and Compliance.
 2. Confirm entity classification, governance roles, business products, vendors, data locations and actual operating processes.
 3. Conduct documented discovery with authorised stakeholders and representative users; update assumptions, requirements and decision records.
-4. Complete the Excel profiling / cleaning and issue log, SQL schema / loads / queries / results, and Power BI model / report as separate student exercises if these are required for the portfolio submission.
+4. Extend the Phase A analytics (already delivered on synthetic data in `06_Analytics_Workstream/` — dataset, SQL schema/queries/results and formula-driven Excel workbook) by building the Power BI model / report separately if required for the portfolio submission; use synthetic or lawfully authorised data only.
 5. Execute UAT only against an available authorised non-production environment and preserve actual results, defect retests and approvals.
 
 ## 7. Publication statement

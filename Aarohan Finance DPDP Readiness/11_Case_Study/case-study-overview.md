@@ -20,9 +20,10 @@ The scenario examines fragmented consent records, unclear ownership of data-righ
 - AS-IS / TO-BE process analysis, BRD, FRD, NFRs, business rules, user stories and RTM.
 - Solution design specifications for consent, data-principal rights, retention, vendors and data flows.
 - UAT strategy, 32 designed test scenarios, traceability, execution template and defect / sign-off checklist.
+- Phase A synthetic-data analytics: 14-table synthetic dataset + CSV extracts, SQLite schema / KPI / data-quality SQL, formula-driven Excel KPI workbook, query outputs and reproducibility scripts (`06_Analytics_Workstream/`).
 
 ## Current validation status
-The 32 UAT scenarios are designed but **Not Executed**. No live prototype, actual UAT evidence, stakeholder interview, business approval, legal opinion, implementation, compliance certification or measured business outcome is claimed. Analytics work is currently scope-only in this package.
+The 32 UAT scenarios are designed but **Not Executed**. No live prototype, actual UAT evidence, stakeholder interview, business approval, legal opinion, implementation, compliance certification or measured business outcome is claimed. Phase A analytics (SQL + Excel) are included on **100% synthetic data only** with simulated KPI results; the Power BI dashboard is not included and is to be built separately by the portfolio owner.
 
 ## Portfolio disclosure
 This is a self-initiated case study based on public regulatory sources, fictional process assumptions and illustrative personas. It is not a real client engagement or legal advice. Regulatory applicability and legal interpretations require current primary-source verification and qualified legal / Compliance review before real-world use.

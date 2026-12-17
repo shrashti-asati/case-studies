@@ -1,0 +1,2 @@
+total_withdrawals,sla_met_count,breach_count,pending_lsp_ack,sla_met_pct,target_pct,status,avg_latency_seconds,max_latency_seconds
+180,177,3,1,98.33,99.0,NOT MET,12.7,134.0

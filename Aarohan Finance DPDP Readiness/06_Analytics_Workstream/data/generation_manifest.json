@@ -1,0 +1,15 @@
+{
+  "snapshot_date": "2026-12-15",
+  "snapshot_ts": "2026-12-15 18:00:00",
+  "seed": 20261217,
+  "counts": {
+    "applications": 2600,
+    "consent_events": 1559,
+    "withdrawals": 180,
+    "age_gate_rows": 1039,
+    "leads": 1600,
+    "retention_records": 2297,
+    "tickets": 1600
+  },
+  "disclaimer": "100% synthetic / fictional data. Not real borrower data and not evidence of any real lender's compliance or performance. Retention periods are illustrative (LQ-03)."
+}

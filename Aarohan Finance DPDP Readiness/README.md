@@ -57,7 +57,7 @@ Aarohan Finance DPDP Readiness/
 ├── 03_FRD/
 ├── 04_RTM/
 ├── 05_User_Stories/
-├── 06_Analytics_Workstream/
+├── 06_Analytics_Workstream/          # Phase A synthetic-data SQL + Excel analytics (dashboard not included)
 ├── 07_UAT_and_Testing/
 ├── 08_Legal_and_Regulatory_Analysis/
 ├── 09_Solution_Design/
@@ -80,6 +80,7 @@ Each folder contains separate, reviewable files for its workstream. The sequence
 | Legal & regulatory | DPDP Act / Rules assessment, commencement and applicability matrix, RBI alignment, regulatory source register and open legal questions |
 | UAT | UAT strategy, 32 test scenarios, test-to-requirement traceability, defect / sign-off checklist, execution-log template and coverage report |
 | Readiness | Implementation roadmap, operating-model / SOP outline and post-implementation evaluation plan |
+| Analytics (Phase A, synthetic data) | 14-table synthetic dataset + CSV extracts, SQLite schema / KPI / data-quality SQL, formula-driven Excel KPI workbook, query outputs and reproducibility scripts; Power BI dashboard not included (portfolio owner build) — see `06_Analytics_Workstream/README.md` |
 
 ## UAT Status
 
@@ -95,7 +96,11 @@ Stakeholders are fictional role-based personas used to demonstrate analysis. The
 
 ## Analytics Workstream Status
 
-The analytics folder currently contains the scope and requirement map only. A completed Excel workbook, SQL scripts / query outputs and Power BI report are **not included** in this package and are not claimed as completed work.
+Phase A analytical deliverables are included under `06_Analytics_Workstream/` and computed **only on 100% synthetic / fictional data** (fixed seed; no real borrower data): a 14-table synthetic dataset + CSV extracts, SQLite schema / KPI / data-quality SQL, a formula-driven Excel KPI workbook, query outputs and reproducible scripts. A **Power BI dashboard is not included** and is to be built separately by the portfolio owner from the provided dataset and KPI definitions. Added under `DEC-09` / `CHG-04`; simulated results are not evidence of any real lender's compliance or performance.
+
+**Simulated KPI baseline (synthetic data, snapshot 2026-12-15):** KPI-01 96.23% (target 100%, NOT MET) · KPI-02 98.33% (target 99%, NOT MET) · KPI-03 90.49% (target ≥90%, MET) · KPI-04 0 premature deletions (MET) · KPI-05 0 minor PII persisted (MET) · KPI-06 62.50% active LSPs pass gate, 2/2 drills PASS (target 100%, NOT MET). Detail: `06_Analytics_Workstream/outputs/KPI_RESULTS.md`; overview and dashboard handoff: `06_Analytics_Workstream/README.md`.
+
+> **Synthetic data disclaimer:** All analytics data, identifiers, amounts and timestamps are generated programmatically for the fictional scenario. Retention periods are illustrative configuration only (`LQ-03`); `P01`/`P02` lawful-ground decisions remain pending (`LQ-01`) and are not counted as consent receipts.
 
 ## Tools & BA Techniques Demonstrated
 
@@ -106,6 +111,7 @@ The analytics folder currently contains the scope and requirement map only. A co
 - Requirements traceability and change control
 - UAT planning, test design, coverage and defect-management structure
 - Implementation-readiness and outcome-measurement planning
+- Synthetic dataset design, SQL (SQLite) KPI and data-quality queries, formula-driven Excel KPI workbook and Power BI dashboard handoff (simulated data only)
 
 ## How to Review
 
@@ -114,6 +120,7 @@ The analytics folder currently contains the scope and requirement map only. A co
 3. Follow `01_BRD/`, `03_FRD/`, `05_User_Stories/` and `04_RTM/` to understand the requirements chain.
 4. Review `02_Process_Maps/` and `09_Solution_Design/` for the target-state process and controls.
 5. Finish with `07_UAT_and_Testing/` and `11_Case_Study/` for validation status and project boundaries.
+6. Review `06_Analytics_Workstream/README.md` for the Phase A synthetic-data SQL + Excel analytics, KPI results and dashboard handoff (Power BI dashboard not included).
 
 ---
 

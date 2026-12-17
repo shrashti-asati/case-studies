@@ -1,0 +1,5 @@
+channel,channel_name,applications,compliant_applications,coverage_pct
+LSP_DLA,LSP / DLA API,315,294,93.33
+BRANCH,Branch Tablet,336,321,95.54
+WEB,Aarohan Website Portal,524,504,96.18
+APP,Aarohan QuickLoan App,1425,1383,97.05

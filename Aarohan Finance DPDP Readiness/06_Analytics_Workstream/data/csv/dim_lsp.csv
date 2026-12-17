@@ -1,0 +1,9 @@
+lsp_id,lsp_name,city,region,active_flag,onboarded_date
+LSP-01,Vridhi FinServe,Mumbai,West,1,2025-03-10
+LSP-02,Nexa Loan Assist,Pune,West,1,2025-04-02
+LSP-03,Pragati Credit Desk,Nagpur,West,1,2025-05-15
+LSP-04,Sahayak Digital Partners,Nashik,West,1,2025-06-20
+LSP-05,Udyam Lending Partner,Indore,Central,1,2025-07-01
+LSP-06,Setu Finance Connect,Jaipur,North,1,2025-08-12
+LSP-07,Arunodaya Finserv,Delhi,North,1,2025-09-05
+LSP-08,Kiran Loan Marketplace,Bengaluru,South,1,2025-10-18

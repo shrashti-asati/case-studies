@@ -1,0 +1,9 @@
+check_id,check_name,violations,expected,status
+DQ-10,Consent events referencing unknown application_id,0,0,PASS
+DQ-11,Withdrawals referencing missing or non-WITHDRAW consent event,0,0,PASS
+DQ-12,Applications referencing unknown channel,0,0,PASS
+DQ-13,Applications referencing unknown lsp_id,0,0,PASS
+DQ-14,Tickets referencing borrower not present in fact_applications,0,0,PASS
+DQ-15,LSP registry rows missing from dim_lsp,0,0,PASS
+DQ-16,Consent events referencing unknown purpose_code,0,0,PASS
+DQ-17,Leads referencing unknown channel,0,0,PASS

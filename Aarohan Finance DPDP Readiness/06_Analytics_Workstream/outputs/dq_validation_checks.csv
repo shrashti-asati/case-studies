@@ -1,0 +1,10 @@
+check_id,check_name,violations,expected,status
+DQ-20,Tickets closed before opened,0,0,PASS
+DQ-21,Age-gate rows where checks_total <> adult_passed + minor_rejected,0,0,PASS
+DQ-22,Applications outside measurement window (2026-01-01 to 2026-11-30),0,0,PASS
+DQ-23,Incident notification timestamp earlier than detection,0,0,PASS
+DQ-24,Withdrawals where withdrawal timestamp is missing,0,0,PASS
+DQ-25,Retention records purged before expiry or while on legal hold (control exception count),0,0,PASS
+DQ-26,Leads purged before 180-day purge due date (control exception count),0,0,PASS
+DQ-27,Negative or zero counts in age-gate aggregates,0,0,PASS
+DQ-28,Business dates missing from dim_date calendar,0,0,PASS

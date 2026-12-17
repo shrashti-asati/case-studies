@@ -1,0 +1,2 @@
+premature_deletions,expired_nonhold_due,timely_purged,timely_purge_pct,overdue_not_purged,legal_hold_records,legal_hold_records_purged,leads_due_for_purge,leads_purged_on_time,lead_purge_pct,leads_overdue_not_purged,premature_lead_purges
+0,543,513,94.48,30,149,0,606,587,96.86,19,0

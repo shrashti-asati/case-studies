@@ -1,0 +1,15 @@
+table_name,row_count
+dim_date,577
+dim_channel,6
+dim_purpose,4
+dim_lsp,8
+fact_applications,2600
+fact_consent_events,1559
+fact_consent_withdrawals,180
+fact_age_gate_events,1039
+fact_leads,1600
+fact_retention_records,2297
+fact_tickets,1600
+fact_lsp_registry,8
+fact_breach_drills,2
+fact_incidents,6

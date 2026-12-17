@@ -39,4 +39,4 @@
 | `SC-02` | Full two-way traceability (`BN` $\leftrightarrow$ `REG`/`GAP` $\leftrightarrow$ `BR` $\leftrightarrow$ `FR`/`NFR` $\leftrightarrow$ `BRL` $\leftrightarrow$ `US` $\leftrightarrow$ `SOL` $\leftrightarrow$ `TC`). | 100% coverage in `06-requirements-traceability-matrix.csv` |
 | `SC-03` | Zero contradiction between DPDP erasure (`Sec. 8(7)`) and PMLA / NBFC KYC / CICRA and applicable statutory recordkeeping. | Explicit legal-hold precedence (`BRL-09`, `BRL-10`) |
 | `SC-04` | Strict honesty: simulated workshops, fictional entities, unresolved legal questions, and unexecuted UAT plans clearly labelled. | 0 fabricated approvals or test results |
-| `SC-05` | Strict analytics exclusion: zero `.sql`, `.xlsx`, `.pbix`, or synthetic raw data; scope definition note only. | 0 excluded analytical artefacts |
+| `SC-05` | Analytics scope (amended by `DEC-09` / `CHG-04`): Phase A SQL + Excel deliverables included on 100% synthetic data; Power BI dashboard not included (portfolio owner build); zero real borrower data. | Simulated KPI baseline computed from synthetic dataset; 0 real-data artefacts |

@@ -1,12 +1,12 @@
 # Architecture, BA Decision, and Change Control Log
 
 **Document ID:** DOC-01-07  
-**Version:** 1.0  
-**Status:** Baselined (Portfolio Case Study)  
+**Version:** 1.1  
+**Status:** Baselined (Portfolio Case Study) — amended 2026-12-17 (`DEC-09` / `CHG-04`)
 
 ---
 
-## 1. Decision Log (`DEC-01` – `DEC-08`)
+## 1. Decision Log (`DEC-01` – `DEC-09`)
 
 | ID | Date | Decision | Alternatives Considered | Rationale | Illustrative Role (Not Actual Approval) |
 |---|---|---|---|---|---|
@@ -17,16 +17,18 @@
 | `DEC-05` | 2026-12-16 | Enforce **Pre-Persistence `<18` Age Gate** rather than building full parental-consent lending flows. | Build Sec. 9 verifiable parental consent for minor borrowers. | Adult-only lending is a product eligibility decision; assess Section 9 and exemptions separately if child data is processed. | `STK-03`, `STK-07` |
 | `DEC-06` | 2026-12-16 | Adopt a **category-based `LEGAL_HOLD_ARCHIVE`** preserving only records subject to verified statutory retention, with purpose/access restrictions and expiry controls, while purging optional PII. | Full delete on request; Indefinite active retention. | Supports DPDP Sec. 8(7)(a) and applicable PMLA / NBFC KYC / CICRA obligations, subject to record-level legal validation. | `STK-03`, `STK-04` |
 | `DEC-07` | 2026-12-16 | Launch Rule 3 notices in **English + Hindi + Marathi + Tamil** Day 1 via metadata CMS supporting all 22 Eighth Schedule languages. | English only; All 22 languages Day 1. | Balances Sec. 5(3) statutory access with realistic pre-May 2027 translation readiness. | `STK-02`, `STK-07` |
-| `DEC-08` | 2026-12-16 | Exclude SQL/Excel/Power BI execution; document scope definition in `09-student-analytics-workstream/01-student-analytics-scope-and-requirement-map.md`. | Build SQL/Power BI inside BA repo. | Strict compliance with Section 2 analytics exclusion boundary. | Portfolio Owner |
+| `DEC-08` | 2026-12-16 | Exclude SQL/Excel/Power BI execution; document scope definition only. *(Superseded by `DEC-09` on 2026-12-17.)* | Build SQL/Power BI inside BA repo. | Strict compliance with Section 2 analytics exclusion boundary (historical baseline; amended by `DEC-09`). | Portfolio Owner |
+| `DEC-09` | 2026-12-17 | Include **Phase A analytical deliverables** (synthetic dataset, SQL schema / KPI / data-quality queries, formula-driven Excel KPI workbook, CSV outputs, reproducibility scripts) in `06_Analytics_Workstream/` on **100% synthetic data only**; the **Power BI dashboard remains out of scope** and is to be built separately by the portfolio owner. | Keep full analytics exclusion (old `DEC-08`); include Power BI dashboard in the package; no analytics at all. | Portfolio owner requested the analytical (SQL + Excel) handoff while retaining the dashboard as her own build; synthetic-only data preserves the no-real-PII and honesty boundaries; affected scope/status documents updated for coherence (`CHG-04`). | Portfolio Owner (amends `DEC-08`) |
 
 ---
 
 **Approval boundary:** All listed decision owners are illustrative stakeholder roles only. No actual stakeholder approval or legal sign-off has been obtained.
 
-## 2. Change Log (`CHG-01` – `CHG-03`)
+## 2. Change Log (`CHG-01` – `CHG-04`)
 
 | ID | Date | Scope Affected | Summary of Change | Status |
 |---|---|---|---|---|
 | `CHG-01` | 2026-12-16 | Full Repository (`01`–`07` + `analytics-scope definition`) | Initial v1.0 baseline built from scratch to exact locked folder schema and `CC-BY-4.0` licence. | Baselined |
 | `CHG-02` | 2026-12-16 | `03-legal-and-regulatory-analysis/*` | Incorporated verified `G.S.R. 843(E)/844(E)/846(E)` dates, RBI Digital Lending `Notification Id=12848`, CICRA 2005, and RBI FREE-AI Committee Report recommendations. | Applied in `v1.0` |
 | `CHG-03` | 2026-12-16 | `05-requirements-engineering/*`, `07-uat-and-testing/*` | Programmatic cross-reference audit confirming 100% ID parity across RTM, UAT CSV, and Markdown specs. | Verified in `v1.0` |
+| `CHG-04` | 2026-12-17 | `06_Analytics_Workstream/*`; `10_Project_Governance_and_Readiness/*`; `07_UAT_and_Testing/*`; `11_Case_Study/*`; `00_Stakeholder_Map_Problem_Statement/00-project-charter.md`; project `README.md`, `FILE_INVENTORY.md`, `.gitignore`; root portfolio `README.md` | Added Phase A analytics deliverables on 100% synthetic data (dataset, SQL, Excel KPI workbook, outputs, scripts); updated scope/status statements to reflect `DEC-09` and replaced stale analytics path references; added `.gitignore` exceptions so the analytics `.sql` and `.xlsx` files can be tracked while `.pbix` / databases remain excluded. Power BI dashboard not included. | Applied in `v1.1` |

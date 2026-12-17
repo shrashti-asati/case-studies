@@ -1,0 +1,6 @@
+record_class,total_records,retention_months_config,expired_nonhold_due,timely_purged,timely_purge_pct,overdue_not_purged,legal_hold_records,premature_deletions,total_purged
+COLLECTION_AUDIO,197,24,112,107,95.54,5,14,0,107
+CONTRACT_RECORD,420,60,51,49,96.08,2,31,0,49
+CREDIT_BUREAU_LINK,420,36,180,167,92.78,13,25,0,167
+KYC_IDENTITY,420,60,51,50,98.04,1,28,0,50
+TRANSACTION_LOG,840,60,149,140,93.96,9,51,0,140

@@ -1,0 +1,2 @@
+active_lsps,passing_lsps,gate_pass_pct,target_pct,lsp_gate_status,drills_total,drills_pass,drill_status,overall_kpi06_status
+8,5,62.5,100.0,NOT MET,2,2,PASS,NOT MET

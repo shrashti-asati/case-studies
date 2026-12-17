@@ -13,7 +13,7 @@
 
 - **Objective:** Validate in a staging environment (India AWS `ap-south-1` with masked QA-generated test profiles) that proposed controls (`SOL-01`–`SOL-08`) satisfy `FR-01`–`FR-28`, `NFR-01`–`NFR-10`, and `BRL-01`–`BRL-20` before **13 May 2027**.
 - **In-Scope:** Multilingual Rule 3 notices on *Aarohan QuickLoan*/Web, granular consent & withdrawal webhooks, adult-only product eligibility gate (assumed business policy; not a blanket statutory prohibition), Rule 4 CM adapter, DSAR Portal (Access, Correction, Erasure with category-based statutory retention review, Nomination), GRO 15-business-day internal target / conditional RB-IOS escalation threshold SLA timers, branch tablet DLP/encryption, CERT-In / applicable RBI / DPDP Rule 7 breach SOAR simulation, LSP DPA / RE DLA reporting-evidence gate, India residency, and RBI Chapter IIIA product-sale / promotional-consent journeys where applicable.
-- **Out-of-Scope:** Production customer PII testing (strictly barred) and downstream student SQL/Excel/Power BI analytics.
+- **Out-of-Scope:** Production customer PII testing (strictly barred) and downstream analytics workstream (`06_Analytics_Workstream/` — Phase A synthetic-data SQL/Excel only; Power BI dashboard not included).
 
 ---
 

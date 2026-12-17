@@ -1,0 +1,2 @@
+checks_total,adult_passed,minor_rejected,minor_rejected_pct_of_checks,minor_rejected_pre_persistence_pct,minor_pii_persisted,target_minor_pii_rows,status
+2903,2832,71,2.45,100.0,0,0,MET

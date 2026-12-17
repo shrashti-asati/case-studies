@@ -1,0 +1,5 @@
+channel,checks_total,adult_passed,minor_rejected,minor_rejected_pct,minor_pii_persisted
+APP,1521,1478,43,2.83,0
+BRANCH,405,396,9,2.22,0
+LSP_DLA,376,366,10,2.66,0
+WEB,601,592,9,1.5,0

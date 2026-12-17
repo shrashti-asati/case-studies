@@ -1,0 +1,6 @@
+aging_bucket,open_tickets,escalated
+0-5 bd,29,0
+6-10 bd,17,0
+11-15 bd,22,0
+16-25 bd,25,0
+> 25 bd,67,32

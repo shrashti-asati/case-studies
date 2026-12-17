@@ -14,7 +14,7 @@
 
 </div>
 
-> **Portfolio scope and evidence:** This repository currently contains **one published, simulated Business Analyst case study** on DPDP readiness for a fictional Indian NBFC. It is a documentation and planning portfolio: no production implementation, executed UAT, completed analytics dashboards, legal opinion, stakeholder approval, or regulatory certification is claimed. Planned work is labelled as planned.
+> **Portfolio scope and evidence:** This repository currently contains **one published, simulated Business Analyst case study** on DPDP readiness for a fictional Indian NBFC, including a **Phase A analytics workstream (SQL + Excel) computed only on 100% synthetic data**. It is a documentation and planning portfolio: no production implementation, executed UAT, Power BI dashboard, real borrower data, legal opinion, stakeholder approval or regulatory certification is claimed. Planned work is labelled as planned; simulated KPI results are not real-lender performance.
 
 ---
 
@@ -53,22 +53,22 @@ I am building this portfolio for **entry-level and internship Business Analyst o
 | **Target roles** | FinTech Business Analyst · Digital Lending Business Analyst · Credit Risk Business Analyst · Junior Business Analyst / BA Intern |
 | **Primary domain interests** | Retail and digital lending, NBFC operations, KYC and consent, data protection, credit-risk monitoring, lending process improvement |
 | **Current BA strengths** | Requirements engineering, regulatory and gap analysis, process and solution design, traceability, UAT planning, governance documentation |
-| **Developing areas** | Independent SQL, Excel and Power BI analysis for lending and credit-risk use cases; additional BFSI case studies |
+| **Developing areas** | Power BI dashboarding for the Phase A synthetic dataset; advanced SQL / Python analytics; additional BFSI case studies |
 
 ## Executive Portfolio Overview
 
-This repository is structured as a recruiter-friendly **Business Analyst portfolio**. The published case study follows a non-analytical BA lifecycle from initiation and regulatory research through requirements, target-state design, UAT planning and transition readiness.
+This repository is structured as a recruiter-friendly **Business Analyst portfolio**. The published case study follows a BA lifecycle from initiation and regulatory research through requirements, target-state design, UAT planning and transition readiness, plus a **Phase A synthetic-data analytics workstream** (SQL + Excel KPI baseline; Power BI dashboard not included).
 
 ### Portfolio at a Glance
 
 | Portfolio Component | Current Status |
 |---|---|
 | **Published case studies** | **1** — Aarohan Finance DPDP Readiness (simulated student case study) |
-| **Project documents** | **41 files** total — **8 workstream folders** plus the project-level README, licence and ignore file |
+| **Project files** | **105 files** (including `.gitignore`) across **13 workstream folders** plus project-level README, file inventory and licence — 47 Markdown, 46 CSV, 2 Excel workbooks, 3 SQL scripts, 4 Python scripts, 1 JSON manifest, licence; 54 files are Phase A analytics on synthetic data |
 | **Requirements** | 11 business requirements · 28 functional requirements · 10 non-functional requirements · 20 business rules · 24 user stories |
 | **Traceability** | 32-row requirements traceability matrix with linked requirement and UAT identifiers |
 | **Validation** | 32 UAT test cases defined; **0 executed** |
-| **Analytics in the published case study** | None — SQL, Excel analytical workbooks, Power BI dashboards, synthetic raw datasets and KPI calculations are explicitly excluded |
+| **Analytics in the published case study** | **Phase A included on 100% synthetic data** — 14-table synthetic dataset (+ CSV extracts), SQLite schema / KPI / data-quality SQL (24/24 DQ checks PASS), formula-driven Excel KPI workbook, query outputs and scripts. The **Power BI dashboard is not included** (portfolio owner build). Simulated KPI baseline: KPI-01 96.23% NOT MET · KPI-02 98.33% NOT MET · KPI-03 90.49% MET · KPI-04 0 premature deletions MET · KPI-05 0 minor PII persisted MET · KPI-06 62.50% LSP gate pass NOT MET (drills 2/2 PASS) |
 | **Legal, stakeholder and production status** | Open legal questions logged for review; no stakeholder or legal sign-off; no production implementation |
 
 > [!IMPORTANT]
@@ -76,23 +76,23 @@ This repository is structured as a recruiter-friendly **Business Analyst portfol
 
 ### Five-Minute Review Route
 
-1. Read the [Aarohan project README](./aarohan-finance-dpdp-readiness/README.md) for the problem, scope and evidence summary.
-2. Review the [BRD](./aarohan-finance-dpdp-readiness/04-requirements-engineering/01-business-requirements-document-brd.md) and [user stories with Gherkin acceptance criteria](./aarohan-finance-dpdp-readiness/04-requirements-engineering/05-user-stories-and-acceptance-criteria.md).
-3. Inspect the [TO-BE workflows and context](./aarohan-finance-dpdp-readiness/05-solution-and-process-design/01-to-be-workflows-and-diagrams.md).
-4. Check the [RTM](./aarohan-finance-dpdp-readiness/04-requirements-engineering/06-requirements-traceability-matrix.csv) and [UAT test register](./aarohan-finance-dpdp-readiness/06-validation-and-uat/03-uat-test-cases-and-traceability.csv).
-5. Close with the [Project QA and Completion Report](./aarohan-finance-dpdp-readiness/07-transition-and-delivery/05-project-qa-and-completion-report.md) and the [transparency disclosures](#evidence-transparency--project-status).
+1. Read the [Aarohan project README](./Aarohan%20Finance%20DPDP%20Readiness/README.md) for the problem, scope and evidence summary.
+2. Review the [BRD](./Aarohan%20Finance%20DPDP%20Readiness/01_BRD/01-business-requirements-document.md) and [user stories with Gherkin acceptance criteria](./Aarohan%20Finance%20DPDP%20Readiness/05_User_Stories/user-stories-and-acceptance-criteria.md).
+3. Inspect the [TO-BE workflows and context](./Aarohan%20Finance%20DPDP%20Readiness/02_Process_Maps/02-to-be-workflows-and-process-design.md).
+4. Check the [RTM](./Aarohan%20Finance%20DPDP%20Readiness/04_RTM/requirements-traceability-matrix.csv) and [UAT test register](./Aarohan%20Finance%20DPDP%20Readiness/07_UAT_and_Testing/03-uat-test-cases-and-traceability.csv).
+5. Close with the [Project QA and Completion Report](./Aarohan%20Finance%20DPDP%20Readiness/11_Case_Study/project-quality-review.md) and the [transparency disclosures](#evidence-transparency--project-status).
 
 ---
 
 ## Featured Project: Aarohan Finance DPDP Readiness
 
-- **Project README:** [Open the full case study](./aarohan-finance-dpdp-readiness/README.md)
+- **Project README:** [Open the full case study](./Aarohan%20Finance%20DPDP%20Readiness/README.md)
 - **Project type:** Independent, simulated student Business Analyst case study
 - **Domain:** Indian retail NBFC / FinTech — data protection, digital lending and regulatory readiness
 - **Target regulatory milestone:** DPDP Phase III — **13 May 2027**
 - **Current status:** Portfolio baseline only — proposed design, UAT not executed, legal and stakeholder review pending
 
-**Quick links:** [Project README](./aarohan-finance-dpdp-readiness/README.md) · [Business Problem](./aarohan-finance-dpdp-readiness/README.md#business-context--problem-statement) · [Regulatory Research](./aarohan-finance-dpdp-readiness/02-regulatory-and-domain-research/01-dpdp-act-and-rules-assessment.md) · [BRD](./aarohan-finance-dpdp-readiness/04-requirements-engineering/01-business-requirements-document-brd.md) · [FRD](./aarohan-finance-dpdp-readiness/04-requirements-engineering/02-functional-requirements-document-frd.md) · [User Stories](./aarohan-finance-dpdp-readiness/04-requirements-engineering/05-user-stories-and-acceptance-criteria.md) · [RTM](./aarohan-finance-dpdp-readiness/04-requirements-engineering/06-requirements-traceability-matrix.csv) · [Process & Solution Design](./aarohan-finance-dpdp-readiness/05-solution-and-process-design/01-to-be-workflows-and-diagrams.md) · [UAT Plan](./aarohan-finance-dpdp-readiness/06-validation-and-uat/02-uat-strategy-and-test-plan.md) · [Delivery Roadmap](./aarohan-finance-dpdp-readiness/07-transition-and-delivery/01-implementation-roadmap-and-readiness.md)
+**Quick links:** [Project README](./Aarohan%20Finance%20DPDP%20Readiness/README.md) · [Business Problem](./Aarohan%20Finance%20DPDP%20Readiness/README.md#business-problem) · [Regulatory Research](./Aarohan%20Finance%20DPDP%20Readiness/08_Legal_and_Regulatory_Analysis/01-dpdp-act-and-rules-assessment.md) · [BRD](./Aarohan%20Finance%20DPDP%20Readiness/01_BRD/01-business-requirements-document.md) · [FRD](./Aarohan%20Finance%20DPDP%20Readiness/03_FRD/01-functional-requirements-document.md) · [User Stories](./Aarohan%20Finance%20DPDP%20Readiness/05_User_Stories/user-stories-and-acceptance-criteria.md) · [RTM](./Aarohan%20Finance%20DPDP%20Readiness/04_RTM/requirements-traceability-matrix.csv) · [Process & Solution Design](./Aarohan%20Finance%20DPDP%20Readiness/02_Process_Maps/02-to-be-workflows-and-process-design.md) · [UAT Plan](./Aarohan%20Finance%20DPDP%20Readiness/07_UAT_and_Testing/02-uat-strategy-and-test-plan.md) · [Delivery Roadmap](./Aarohan%20Finance%20DPDP%20Readiness/10_Project_Governance_and_Readiness/01-implementation-roadmap-and-readiness.md) · [Analytics Workstream (synthetic Phase A)](./Aarohan%20Finance%20DPDP%20Readiness/06_Analytics_Workstream/README.md) · [Simulated KPI Results](./Aarohan%20Finance%20DPDP%20Readiness/06_Analytics_Workstream/outputs/KPI_RESULTS.md)
 
 ### Project Snapshot
 
@@ -105,7 +105,7 @@ This repository is structured as a recruiter-friendly **Business Analyst portfol
 | **Requirements** | 11 BRs, 28 FRs, 10 NFRs, 20 business rules, 24 user stories with Gherkin acceptance criteria |
 | **Design** | 8 solution components (`SOL-01`–`SOL-08`), 16 personal-data inventory domains (`PDI-01`–`PDI-16`), consent/rights, retention, vendor and security specifications |
 | **Traceability and UAT** | 32-row RTM (`RTM-01`–`RTM-32`); 32 UAT cases (`TC-01`–`TC-32`), all `Not Executed` |
-| **Scope boundary** | Non-analytical BA documentation only; SQL, Excel workbooks, Power BI, datasets and KPI calculations are excluded |
+| **Scope boundary** | BA documentation and planning baseline plus Phase A synthetic-data analytics (SQL + Excel); Power BI dashboard not included; no production implementation, real borrower data or real-lender results |
 
 ### Business Problem
 
@@ -128,20 +128,20 @@ The case study analyses this gap and produces **proposed** requirements, process
 2. **Current-state discovery and gap diagnosis** — Document simulated AS-IS data flows, pain points, root causes and business needs.
 3. **Requirements engineering** — Define testable, prioritized BRD, FRD, NFRs, business rules, user stories and a linked RTM.
 4. **Target process and solution design** — Specify TO-BE workflows, personal data inventory/RoPA, consent and rights lifecycle, retention rules, vendor/security controls and solution options.
-5. **Validation and transition planning** — Prepare requirements quality checks, a UAT plan and test register, a phased roadmap, SOP/handover material and an analytics scope boundary.
+5. **Validation and transition planning** — Prepare requirements quality checks, a UAT plan and test register, a phased roadmap, SOP/handover material and a Phase A synthetic-data analytics baseline (SQL + Excel; Power BI dashboard not included).
 
 ### Project Deliverables and Documentation Links
 
 | Workstream | Direct Document Links |
 |---|---|
-| **Start here and governance** | [Project README](./aarohan-finance-dpdp-readiness/README.md) · [Project Charter](./aarohan-finance-dpdp-readiness/01-initiation-and-governance/01-project-charter.md) · [Scope and Objectives](./aarohan-finance-dpdp-readiness/01-initiation-and-governance/02-scope-and-objectives.md) · [Stakeholder Register and RACI](./aarohan-finance-dpdp-readiness/01-initiation-and-governance/03-stakeholder-register-and-raci.md) · [BA Approach and Communication Plan](./aarohan-finance-dpdp-readiness/01-initiation-and-governance/04-ba-approach-and-communication-plan.md) · [RAID Log](./aarohan-finance-dpdp-readiness/01-initiation-and-governance/05-raid-log.md) · [Glossary](./aarohan-finance-dpdp-readiness/01-initiation-and-governance/06-glossary.md) · [Decision and Change Log](./aarohan-finance-dpdp-readiness/01-initiation-and-governance/07-decision-and-change-log.md) |
-| **Business problem and discovery** | [Business Context and Problem Statement](./aarohan-finance-dpdp-readiness/README.md#business-context--problem-statement) · [Business Objectives](./aarohan-finance-dpdp-readiness/README.md#business-objectives) · [Discovery Plan and Interview Guide](./aarohan-finance-dpdp-readiness/03-business-discovery/01-discovery-plan-and-interview-guide.md) · [Simulated Discovery Findings](./aarohan-finance-dpdp-readiness/03-business-discovery/02-simulated-discovery-findings.md) · [AS-IS Processes and Pain Points](./aarohan-finance-dpdp-readiness/03-business-discovery/03-as-is-process-and-pain-points.md) · [Gap Analysis and Business Needs](./aarohan-finance-dpdp-readiness/03-business-discovery/04-gap-analysis-and-business-needs.md) |
-| **Regulatory research** | [DPDP Act and Rules Assessment](./aarohan-finance-dpdp-readiness/02-regulatory-and-domain-research/01-dpdp-act-and-rules-assessment.md) · [Commencement and Applicability Matrix](./aarohan-finance-dpdp-readiness/02-regulatory-and-domain-research/02-commencement-and-applicability-matrix.md) · [RBI/PMLA/CICRA Alignment](./aarohan-finance-dpdp-readiness/02-regulatory-and-domain-research/03-rbi-nbfc-regulatory-alignment.md) · [Regulatory Source Register (CSV)](./aarohan-finance-dpdp-readiness/02-regulatory-and-domain-research/04-regulatory-source-register.csv) · [Legal Review Questions](./aarohan-finance-dpdp-readiness/02-regulatory-and-domain-research/05-legal-review-and-unresolved-questions.md) |
-| **Requirements engineering** | [Business Requirements Document (BRD)](./aarohan-finance-dpdp-readiness/04-requirements-engineering/01-business-requirements-document-brd.md) · [Functional Requirements Document (FRD)](./aarohan-finance-dpdp-readiness/04-requirements-engineering/02-functional-requirements-document-frd.md) · [Non-Functional Requirements](./aarohan-finance-dpdp-readiness/04-requirements-engineering/03-non-functional-requirements.md) · [Business Rules Catalogue](./aarohan-finance-dpdp-readiness/04-requirements-engineering/04-business-rules-catalogue.md) · [User Stories and Acceptance Criteria](./aarohan-finance-dpdp-readiness/04-requirements-engineering/05-user-stories-and-acceptance-criteria.md) · [Requirements Traceability Matrix (CSV)](./aarohan-finance-dpdp-readiness/04-requirements-engineering/06-requirements-traceability-matrix.csv) |
-| **Process and solution design** | [TO-BE Workflows and Context](./aarohan-finance-dpdp-readiness/05-solution-and-process-design/01-to-be-workflows-and-diagrams.md) · [Personal Data Inventory and Flows](./aarohan-finance-dpdp-readiness/05-solution-and-process-design/02-personal-data-inventory-and-flows.md) · [Consent and Rights Lifecycle](./aarohan-finance-dpdp-readiness/05-solution-and-process-design/03-consent-and-rights-lifecycle-spec.md) · [Retention, Archival and Deletion](./aarohan-finance-dpdp-readiness/05-solution-and-process-design/04-retention-archival-and-deletion-policy-spec.md) · [Vendor, Processor and Security Controls](./aarohan-finance-dpdp-readiness/05-solution-and-process-design/05-vendor-processor-and-security-controls.md) · [Solution Options and Recommendation](./aarohan-finance-dpdp-readiness/05-solution-and-process-design/06-solution-options-and-recommendation.md) |
-| **Validation and UAT** | [Requirements Quality Checklist](./aarohan-finance-dpdp-readiness/06-validation-and-uat/01-requirements-quality-checklist.md) · [UAT Strategy and Test Plan](./aarohan-finance-dpdp-readiness/06-validation-and-uat/02-uat-strategy-and-test-plan.md) · [UAT Test Cases and Traceability (CSV)](./aarohan-finance-dpdp-readiness/06-validation-and-uat/03-uat-test-cases-and-traceability.csv) · [Defect Log and Sign-Off Checklist](./aarohan-finance-dpdp-readiness/06-validation-and-uat/04-defect-log-and-signoff-checklist.md) |
-| **Transition and delivery** | [Implementation Roadmap and Readiness](./aarohan-finance-dpdp-readiness/07-transition-and-delivery/01-implementation-roadmap-and-readiness.md) · [Training, SOP and Handover Pack](./aarohan-finance-dpdp-readiness/07-transition-and-delivery/02-training-sop-and-handover-pack.md) · [Post-Implementation Evaluation Plan](./aarohan-finance-dpdp-readiness/07-transition-and-delivery/03-post-implementation-evaluation-plan.md) · [Interview Defence and Portfolio Summary](./aarohan-finance-dpdp-readiness/07-transition-and-delivery/04-interview-defence-and-portfolio-summary.md) · [Project QA and Completion Report](./aarohan-finance-dpdp-readiness/07-transition-and-delivery/05-project-qa-and-completion-report.md) |
-| **Analytics scope boundary** | [Analytics Scope Handoff Note](./aarohan-finance-dpdp-readiness/analytics-handoff/01-analytics-scope-handoff-note.md) |
+| **Start here and governance** | [Project README](./Aarohan%20Finance%20DPDP%20Readiness/README.md) · [Project Charter](./Aarohan%20Finance%20DPDP%20Readiness/00_Stakeholder_Map_Problem_Statement/00-project-charter.md) · [Scope and Objectives](./Aarohan%20Finance%20DPDP%20Readiness/10_Project_Governance_and_Readiness/02-scope-and-objectives.md) · [Stakeholder Register and RACI](./Aarohan%20Finance%20DPDP%20Readiness/00_Stakeholder_Map_Problem_Statement/01-stakeholder-register.md) · [BA Approach and Communication Plan](./Aarohan%20Finance%20DPDP%20Readiness/10_Project_Governance_and_Readiness/03-business-analysis-approach.md) · [RAID Log](./Aarohan%20Finance%20DPDP%20Readiness/10_Project_Governance_and_Readiness/04-raid-log.md) · [Glossary](./Aarohan%20Finance%20DPDP%20Readiness/10_Project_Governance_and_Readiness/05-glossary.md) · [Decision and Change Log](./Aarohan%20Finance%20DPDP%20Readiness/10_Project_Governance_and_Readiness/06-decision-and-change-log.md) |
+| **Business problem and discovery** | [Business Context and Problem Statement](./Aarohan%20Finance%20DPDP%20Readiness/README.md#business-problem) · [Business Objectives](./Aarohan%20Finance%20DPDP%20Readiness/README.md#business-objectives) · [Discovery Plan and Interview Guide](./Aarohan%20Finance%20DPDP%20Readiness/00_Stakeholder_Map_Problem_Statement/01-discovery-plan-and-interview-guide.md) · [Simulated Discovery Findings](./Aarohan%20Finance%20DPDP%20Readiness/00_Stakeholder_Map_Problem_Statement/02-simulated-discovery-findings.md) · [AS-IS Processes and Pain Points](./Aarohan%20Finance%20DPDP%20Readiness/02_Process_Maps/01-as-is-process-and-pain-points.md) · [Gap Analysis and Business Needs](./Aarohan%20Finance%20DPDP%20Readiness/00_Stakeholder_Map_Problem_Statement/04-gap-analysis-and-business-needs.md) |
+| **Regulatory research** | [DPDP Act and Rules Assessment](./Aarohan%20Finance%20DPDP%20Readiness/08_Legal_and_Regulatory_Analysis/01-dpdp-act-and-rules-assessment.md) · [Commencement and Applicability Matrix](./Aarohan%20Finance%20DPDP%20Readiness/08_Legal_and_Regulatory_Analysis/02-commencement-and-applicability-matrix.md) · [RBI/PMLA/CICRA Alignment](./Aarohan%20Finance%20DPDP%20Readiness/08_Legal_and_Regulatory_Analysis/03-rbi-nbfc-regulatory-alignment.md) · [Regulatory Source Register (CSV)](./Aarohan%20Finance%20DPDP%20Readiness/08_Legal_and_Regulatory_Analysis/04-regulatory-source-register.csv) · [Legal Review Questions](./Aarohan%20Finance%20DPDP%20Readiness/08_Legal_and_Regulatory_Analysis/05-legal-review-and-unresolved-questions.md) |
+| **Requirements engineering** | [Business Requirements Document (BRD)](./Aarohan%20Finance%20DPDP%20Readiness/01_BRD/01-business-requirements-document.md) · [Functional Requirements Document (FRD)](./Aarohan%20Finance%20DPDP%20Readiness/03_FRD/01-functional-requirements-document.md) · [Non-Functional Requirements](./Aarohan%20Finance%20DPDP%20Readiness/03_FRD/02-non-functional-requirements.md) · [Business Rules Catalogue](./Aarohan%20Finance%20DPDP%20Readiness/03_FRD/03-business-rules-catalogue.md) · [User Stories and Acceptance Criteria](./Aarohan%20Finance%20DPDP%20Readiness/05_User_Stories/user-stories-and-acceptance-criteria.md) · [Requirements Traceability Matrix (CSV)](./Aarohan%20Finance%20DPDP%20Readiness/04_RTM/requirements-traceability-matrix.csv) |
+| **Process and solution design** | [TO-BE Workflows and Context](./Aarohan%20Finance%20DPDP%20Readiness/02_Process_Maps/02-to-be-workflows-and-process-design.md) · [Personal Data Inventory and Flows](./Aarohan%20Finance%20DPDP%20Readiness/09_Solution_Design/02-personal-data-inventory-and-flows.md) · [Consent and Rights Lifecycle](./Aarohan%20Finance%20DPDP%20Readiness/09_Solution_Design/03-consent-and-rights-lifecycle-spec.md) · [Retention, Archival and Deletion](./Aarohan%20Finance%20DPDP%20Readiness/09_Solution_Design/04-retention-archival-and-deletion-policy-spec.md) · [Vendor, Processor and Security Controls](./Aarohan%20Finance%20DPDP%20Readiness/09_Solution_Design/05-vendor-processor-and-security-controls.md) · [Solution Options and Recommendation](./Aarohan%20Finance%20DPDP%20Readiness/09_Solution_Design/06-solution-options-and-recommendation.md) |
+| **Validation and UAT** | [Requirements Quality Checklist](./Aarohan%20Finance%20DPDP%20Readiness/07_UAT_and_Testing/01-requirements-quality-checklist.md) · [UAT Strategy and Test Plan](./Aarohan%20Finance%20DPDP%20Readiness/07_UAT_and_Testing/02-uat-strategy-and-test-plan.md) · [UAT Test Cases and Traceability (CSV)](./Aarohan%20Finance%20DPDP%20Readiness/07_UAT_and_Testing/03-uat-test-cases-and-traceability.csv) · [Defect Log and Sign-Off Checklist](./Aarohan%20Finance%20DPDP%20Readiness/07_UAT_and_Testing/04-defect-log-and-signoff-checklist.md) |
+| **Transition and delivery** | [Implementation Roadmap and Readiness](./Aarohan%20Finance%20DPDP%20Readiness/10_Project_Governance_and_Readiness/01-implementation-roadmap-and-readiness.md) · [Training, SOP and Handover Pack](./Aarohan%20Finance%20DPDP%20Readiness/10_Project_Governance_and_Readiness/02-training-sop-and-operating-model.md) · [Post-Implementation Evaluation Plan](./Aarohan%20Finance%20DPDP%20Readiness/10_Project_Governance_and_Readiness/03-post-implementation-evaluation-plan.md) · [Interview Defence and Portfolio Summary](./Aarohan%20Finance%20DPDP%20Readiness/11_Case_Study/case-study-summary-and-interview-defence.md) · [Project QA and Completion Report](./Aarohan%20Finance%20DPDP%20Readiness/11_Case_Study/project-quality-review.md) |
+| **Analytics — Phase A (100% synthetic data)** | [Analytics Workstream README & dashboard handoff](./Aarohan%20Finance%20DPDP%20Readiness/06_Analytics_Workstream/README.md) · [Simulated KPI Results](./Aarohan%20Finance%20DPDP%20Readiness/06_Analytics_Workstream/outputs/KPI_RESULTS.md) · [Excel KPI Analysis Workbook](./Aarohan%20Finance%20DPDP%20Readiness/06_Analytics_Workstream/excel/Aarohan_DPDP_KPI_Analysis_Workbook.xlsx) · [Synthetic Dataset Workbook](./Aarohan%20Finance%20DPDP%20Readiness/06_Analytics_Workstream/data/Aarohan_DPDP_Synthetic_Dataset.xlsx) · [Scope Definition & Requirement Map](./Aarohan%20Finance%20DPDP%20Readiness/06_Analytics_Workstream/student-analytics-scope-and-requirement-map.md) |
 
 ---
 
@@ -151,14 +151,14 @@ The evidence below comes from a **simulated portfolio case study**. It demonstra
 
 | Competency | Evidence in This Portfolio |
 |---|---|
-| **Business problem framing and gap analysis** | Simulated discovery findings, AS-IS pain points, 13 gaps, 9 business needs and root-cause analysis — [Discovery and Gap Analysis](./aarohan-finance-dpdp-readiness/03-business-discovery/04-gap-analysis-and-business-needs.md) |
-| **Regulatory and policy analysis** | Mapping DPDP Act/Rules with RBI, PMLA, CICRA, RB-IOS 2026 and CERT-In controls, plus 13 open legal questions for qualified review — [Regulatory Research](./aarohan-finance-dpdp-readiness/02-regulatory-and-domain-research/01-dpdp-act-and-rules-assessment.md) |
-| **Stakeholder analysis and engagement planning** | Assumed stakeholder personas, RACI, communication cadence and structured interview guide; no live workshops or approvals are claimed — [Stakeholder Register and RACI](./aarohan-finance-dpdp-readiness/01-initiation-and-governance/03-stakeholder-register-and-raci.md) |
+| **Business problem framing and gap analysis** | Simulated discovery findings, AS-IS pain points, 13 gaps, 9 business needs and root-cause analysis — [Discovery and Gap Analysis](./Aarohan%20Finance%20DPDP%20Readiness/00_Stakeholder_Map_Problem_Statement/04-gap-analysis-and-business-needs.md) |
+| **Regulatory and policy analysis** | Mapping DPDP Act/Rules with RBI, PMLA, CICRA, RB-IOS 2026 and CERT-In controls, plus 13 open legal questions for qualified review — [Regulatory Research](./Aarohan%20Finance%20DPDP%20Readiness/08_Legal_and_Regulatory_Analysis/01-dpdp-act-and-rules-assessment.md) |
+| **Stakeholder analysis and engagement planning** | Assumed stakeholder personas, RACI, communication cadence and structured interview guide; no live workshops or approvals are claimed — [Stakeholder Register and RACI](./Aarohan%20Finance%20DPDP%20Readiness/00_Stakeholder_Map_Problem_Statement/01-stakeholder-register.md) |
 | **Requirements engineering** | BRD, FRD, NFRs, business rules catalogue, 24 user stories with Gherkin acceptance criteria and MoSCoW prioritization — [Requirements Engineering](#requirements-engineering--traceability) |
 | **Process analysis and solution design** | TO-BE workflows, context and data-flow diagrams, personal data inventory/RoPA, consent/rights, retention, vendor and security specifications, and solution options analysis — [Process and Solution Design](#process-analysis--solution-design) |
-| **Traceability and change governance** | Linked RTM, RAID log, decision and change log, glossary and requirements quality checklist — [RTM (CSV)](./aarohan-finance-dpdp-readiness/04-requirements-engineering/06-requirements-traceability-matrix.csv) |
+| **Traceability and change governance** | Linked RTM, RAID log, decision and change log, glossary and requirements quality checklist — [RTM (CSV)](./Aarohan%20Finance%20DPDP%20Readiness/04_RTM/requirements-traceability-matrix.csv) |
 | **UAT and validation planning** | UAT strategy, 32 traceable test cases, defect log template and sign-off checklist; all test cases remain unexecuted — [UAT and Validation](#uat--validation-documentation) |
-| **Transition and communication** | Phased roadmap, training/SOP handover pack, evaluation criteria, interview defence guide and project QA report — [Transition and Delivery](./aarohan-finance-dpdp-readiness/07-transition-and-delivery/01-implementation-roadmap-and-readiness.md) |
+| **Transition and communication** | Phased roadmap, training/SOP handover pack, evaluation criteria, interview defence guide and project QA report — [Transition and Delivery](./Aarohan%20Finance%20DPDP%20Readiness/10_Project_Governance_and_Readiness/01-implementation-roadmap-and-readiness.md) |
 
 ## Requirements Engineering & Traceability
 
@@ -176,14 +176,14 @@ flowchart LR
 
 | Artifact | Defined Scope | Direct Link |
 |---|---|---|
-| **Business Requirements Document** | 11 business requirements (`BR-01`–`BR-11`) with objectives, scope, assumptions and priorities | [BRD](./aarohan-finance-dpdp-readiness/04-requirements-engineering/01-business-requirements-document-brd.md) |
-| **Functional Requirements Document** | 28 functional requirements (`FR-01`–`FR-28`) covering consent, rights, retention, vendor controls and incident workflows | [FRD](./aarohan-finance-dpdp-readiness/04-requirements-engineering/02-functional-requirements-document-frd.md) |
-| **Non-Functional Requirements** | 10 NFRs (`NFR-01`–`NFR-10`) covering security, privacy, auditability, availability and performance considerations | [NFRs](./aarohan-finance-dpdp-readiness/04-requirements-engineering/03-non-functional-requirements.md) |
-| **Business Rules Catalogue** | 20 business rules (`BRL-01`–`BRL-20`) defining consent, retention, legal-hold and rights-handling constraints | [Business Rules](./aarohan-finance-dpdp-readiness/04-requirements-engineering/04-business-rules-catalogue.md) |
-| **User Stories and Acceptance Criteria** | 24 user stories (`US-01`–`US-24`) with Gherkin Given/When/Then acceptance criteria and MoSCoW prioritization | [User Stories](./aarohan-finance-dpdp-readiness/04-requirements-engineering/05-user-stories-and-acceptance-criteria.md) |
-| **Requirements Traceability Matrix** | 32 RTM rows (`RTM-01`–`RTM-32`) linking business needs, regulatory controls, gaps, requirements, rules, stories, solution components and UAT cases | [RTM (CSV)](./aarohan-finance-dpdp-readiness/04-requirements-engineering/06-requirements-traceability-matrix.csv) |
+| **Business Requirements Document** | 11 business requirements (`BR-01`–`BR-11`) with objectives, scope, assumptions and priorities | [BRD](./Aarohan%20Finance%20DPDP%20Readiness/01_BRD/01-business-requirements-document.md) |
+| **Functional Requirements Document** | 28 functional requirements (`FR-01`–`FR-28`) covering consent, rights, retention, vendor controls and incident workflows | [FRD](./Aarohan%20Finance%20DPDP%20Readiness/03_FRD/01-functional-requirements-document.md) |
+| **Non-Functional Requirements** | 10 NFRs (`NFR-01`–`NFR-10`) covering security, privacy, auditability, availability and performance considerations | [NFRs](./Aarohan%20Finance%20DPDP%20Readiness/03_FRD/02-non-functional-requirements.md) |
+| **Business Rules Catalogue** | 20 business rules (`BRL-01`–`BRL-20`) defining consent, retention, legal-hold and rights-handling constraints | [Business Rules](./Aarohan%20Finance%20DPDP%20Readiness/03_FRD/03-business-rules-catalogue.md) |
+| **User Stories and Acceptance Criteria** | 24 user stories (`US-01`–`US-24`) with Gherkin Given/When/Then acceptance criteria and MoSCoW prioritization | [User Stories](./Aarohan%20Finance%20DPDP%20Readiness/05_User_Stories/user-stories-and-acceptance-criteria.md) |
+| **Requirements Traceability Matrix** | 32 RTM rows (`RTM-01`–`RTM-32`) linking business needs, regulatory controls, gaps, requirements, rules, stories, solution components and UAT cases | [RTM (CSV)](./Aarohan%20Finance%20DPDP%20Readiness/04_RTM/requirements-traceability-matrix.csv) |
 
-**Traceability status:** `Portfolio Baseline – Pending Stakeholder / Legal Review`. This is not business, legal or compliance approval. A [requirements quality checklist](./aarohan-finance-dpdp-readiness/06-validation-and-uat/01-requirements-quality-checklist.md) records the self-review criteria applied.
+**Traceability status:** `Portfolio Baseline – Pending Stakeholder / Legal Review`. This is not business, legal or compliance approval. A [requirements quality checklist](./Aarohan%20Finance%20DPDP%20Readiness/07_UAT_and_Testing/01-requirements-quality-checklist.md) records the self-review criteria applied.
 
 ## Process Analysis & Solution Design
 
@@ -191,12 +191,12 @@ The target-state design translates the requirements into proposed workflows, dat
 
 | Design Area | What the Documentation Defines | Direct Link |
 |---|---|---|
-| **TO-BE workflows and context** | As-is-to-to-be process changes, Mermaid workflow and context diagrams, and proposed operating model | [TO-BE Workflows](./aarohan-finance-dpdp-readiness/05-solution-and-process-design/01-to-be-workflows-and-diagrams.md) |
-| **Personal Data Inventory / RoPA** | 16 personal-data domains (`PDI-01`–`PDI-16`) with purposes, data items, systems, retention and processor flows | [Personal Data Inventory](./aarohan-finance-dpdp-readiness/05-solution-and-process-design/02-personal-data-inventory-and-flows.md) |
-| **Consent and rights lifecycle** | Standalone Rule 3 notice content, consent capture and withdrawal, grievance and data-principal rights workflows | [Consent and Rights Lifecycle](./aarohan-finance-dpdp-readiness/05-solution-and-process-design/03-consent-and-rights-lifecycle-spec.md) |
-| **Retention, archival and deletion** | Category-based retention periods, statutory/legal-hold precedence and erasure decision rules | [Retention and Deletion](./aarohan-finance-dpdp-readiness/05-solution-and-process-design/04-retention-archival-and-deletion-policy-spec.md) |
-| **Vendor, processor and security controls** | Proposed processor obligations, DPA expectations, access controls, logging and incident-response coordination | [Vendor and Security Controls](./aarohan-finance-dpdp-readiness/05-solution-and-process-design/05-vendor-processor-and-security-controls.md) |
-| **Solution options and recommendation** | Build/buy/partner evaluation criteria and the proposed **Hybrid Decoupled Privacy Layer** recommendation (`DEC-02`) | [Solution Options and Recommendation](./aarohan-finance-dpdp-readiness/05-solution-and-process-design/06-solution-options-and-recommendation.md) |
+| **TO-BE workflows and context** | As-is-to-to-be process changes, Mermaid workflow and context diagrams, and proposed operating model | [TO-BE Workflows](./Aarohan%20Finance%20DPDP%20Readiness/02_Process_Maps/02-to-be-workflows-and-process-design.md) |
+| **Personal Data Inventory / RoPA** | 16 personal-data domains (`PDI-01`–`PDI-16`) with purposes, data items, systems, retention and processor flows | [Personal Data Inventory](./Aarohan%20Finance%20DPDP%20Readiness/09_Solution_Design/02-personal-data-inventory-and-flows.md) |
+| **Consent and rights lifecycle** | Standalone Rule 3 notice content, consent capture and withdrawal, grievance and data-principal rights workflows | [Consent and Rights Lifecycle](./Aarohan%20Finance%20DPDP%20Readiness/09_Solution_Design/03-consent-and-rights-lifecycle-spec.md) |
+| **Retention, archival and deletion** | Category-based retention periods, statutory/legal-hold precedence and erasure decision rules | [Retention and Deletion](./Aarohan%20Finance%20DPDP%20Readiness/09_Solution_Design/04-retention-archival-and-deletion-policy-spec.md) |
+| **Vendor, processor and security controls** | Proposed processor obligations, DPA expectations, access controls, logging and incident-response coordination | [Vendor and Security Controls](./Aarohan%20Finance%20DPDP%20Readiness/09_Solution_Design/05-vendor-processor-and-security-controls.md) |
+| **Solution options and recommendation** | Build/buy/partner evaluation criteria and the proposed **Hybrid Decoupled Privacy Layer** recommendation (`DEC-02`) | [Solution Options and Recommendation](./Aarohan%20Finance%20DPDP%20Readiness/09_Solution_Design/06-solution-options-and-recommendation.md) |
 
 ## UAT & Validation Documentation
 
@@ -204,10 +204,10 @@ Validation is documented as a **plan**, not as executed testing. No test results
 
 | Validation Artefact | Purpose | Current Status |
 |---|---|---|
-| [Requirements Quality Checklist](./aarohan-finance-dpdp-readiness/06-validation-and-uat/01-requirements-quality-checklist.md) | Self-review of atomicity, completeness, consistency, testability, prioritization, legal-question separation and analytics exclusion | Portfolio baseline checklist |
-| [UAT Strategy and Test Plan](./aarohan-finance-dpdp-readiness/06-validation-and-uat/02-uat-strategy-and-test-plan.md) | Scope, entry/exit criteria, environment assumptions, severity/retest protocol and data-integrity controls | Plan prepared — **not executed** |
-| [UAT Test Cases and Traceability (CSV)](./aarohan-finance-dpdp-readiness/06-validation-and-uat/03-uat-test-cases-and-traceability.csv) | 32 traceable cases (`TC-01`–`TC-32`) linked to requirements and solution components | **32 Not Executed** |
-| [Defect Log and Sign-Off Checklist](./aarohan-finance-dpdp-readiness/06-validation-and-uat/04-defect-log-and-signoff-checklist.md) | Execution-ready defect, retest and sign-off templates | Template only — no defects logged, no sign-offs granted |
+| [Requirements Quality Checklist](./Aarohan%20Finance%20DPDP%20Readiness/07_UAT_and_Testing/01-requirements-quality-checklist.md) | Self-review of atomicity, completeness, consistency, testability, prioritization, legal-question separation and analytics boundary (Phase A synthetic-only analytics isolated) | Portfolio baseline checklist |
+| [UAT Strategy and Test Plan](./Aarohan%20Finance%20DPDP%20Readiness/07_UAT_and_Testing/02-uat-strategy-and-test-plan.md) | Scope, entry/exit criteria, environment assumptions, severity/retest protocol and data-integrity controls | Plan prepared — **not executed** |
+| [UAT Test Cases and Traceability (CSV)](./Aarohan%20Finance%20DPDP%20Readiness/07_UAT_and_Testing/03-uat-test-cases-and-traceability.csv) | 32 traceable cases (`TC-01`–`TC-32`) linked to requirements and solution components | **32 Not Executed** |
+| [Defect Log and Sign-Off Checklist](./Aarohan%20Finance%20DPDP%20Readiness/07_UAT_and_Testing/04-defect-log-and-signoff-checklist.md) | Execution-ready defect, retest and sign-off templates | Template only — no defects logged, no sign-offs granted |
 
 > [!NOTE]
 > No staging test results, defect closure, business sign-off, legal sign-off or production readiness is evidenced anywhere in this repository.
@@ -218,16 +218,16 @@ The table separates evidence delivered in this repository from foundational prac
 
 | Skill Area | Evidence / Context | Honest Status |
 |---|---|---|
-| **BA documentation and registers** | 36 Markdown documents and 3 CSV registers in the Aarohan case study, including requirements, RTM and UAT test register | **Demonstrated** in the published simulated case study |
+| **BA documentation and registers** | 47 Markdown documents and 46 CSV files (RTM, RACI, UAT test cases, regulatory source register, synthetic data extracts, query outputs) in the Aarohan case study | **Demonstrated** in the published simulated case study |
 | **Process and solution modelling** | Mermaid TO-BE workflows, context and data-flow diagrams, RoPA and solution options analysis | **Demonstrated** in the published simulated case study |
 | **Traceability and validation design** | Linked IDs across BRD/FRD/rules/stories/RTM/UAT, quality checklist and test cases | **Demonstrated** in the published simulated case study |
 | **Version control and repository presentation** | Git commits, feature branch, pull-request workflow and reviewer-oriented README structure | **Demonstrated** in this repository |
-| **SQL** | Query practice in a separate public OLA ride-booking analysis repository | **Foundational practice** — separate repository, not part of the Aarohan case study |
-| **Microsoft Excel** | Data cleaning and reporting practice in the separate OLA repository | **Foundational practice** — separate repository, not part of the Aarohan case study |
-| **Power BI** | Dashboard-building practice in the separate OLA repository | **Foundational practice** — separate repository, not part of the Aarohan case study |
-| **Python and advanced analytics** | Study and future roadmap only; no Python or advanced analytics deliverable is published here | **Learning / planned** — not claimed as completed |
+| **SQL** | SQLite schema, KPI queries and 24 data-quality checks on the synthetic Aarohan dataset (`06_Analytics_Workstream/sql/`); additional practice in the separate OLA repository | **Demonstrated on synthetic data** — simulated results; separate OLA repo for independent practice |
+| **Microsoft Excel** | Formula-driven KPI analysis workbook (live COUNTIFS/SUMIFS/SUMPRODUCT/NETWORKDAYS formulas) + synthetic dataset workbook (`06_Analytics_Workstream/`) | **Demonstrated on synthetic data** — simulated results, not real-lender performance |
+| **Power BI** | Dashboard-ready synthetic dataset / CSV extracts, KPI measures and page handoff provided (`06_Analytics_Workstream/README.md`); dashboard not included in Phase A; OLA repository practice | **In progress / planned** — dashboard to be built; separate OLA practice |
+| **Python and analytics support scripts** | Stdlib scripts generating the synthetic dataset, running SQLite analytics and exporting CSV outputs (`06_Analytics_Workstream/scripts/`); workbook builder uses `openpyxl` | **Foundational practice** — build/support scripts, not advanced analytics |
 
-**Important boundary:** The published Aarohan case study is intentionally **non-analytical**. It contains no SQL queries, Excel analytical workbook, Power BI dashboard, synthetic raw dataset or KPI calculation. The separate [OLA Ride Booking practice repository](https://github.com/shrashti-asati/OLA-Ride-Booking-Project) is shared for transparency about foundational analytics practice, not as part of the BA case-study evidence.
+**Important boundary:** The published Aarohan case study includes **Phase A analytics on 100% synthetic / fictional data only** — a synthetic dataset, SQLite schema / KPI / data-quality SQL, a formula-driven Excel KPI workbook and CSV query outputs. The **Power BI dashboard is not included**. Simulated KPI results are not real borrower data and not evidence of any real lender's compliance or performance. The separate [OLA Ride Booking practice repository](https://github.com/shrashti-asati/OLA-Ride-Booking-Project) is shared for transparency about foundational analytics practice, not as part of the BA case-study evidence.
 
 ## Tools & Technologies
 
@@ -243,8 +243,9 @@ The table separates evidence delivered in this repository from foundational prac
 | **Registers and traceability** | CSV | Regulatory source register, requirements traceability matrix, UAT test register |
 | **Diagramming** | Mermaid | TO-BE workflows, context and data-flow diagrams embedded in project documents |
 | **Version control** | Git, GitHub | Repository history, issue/PR review workflow and portfolio presentation |
+| **Analytics (Aarohan Phase A, synthetic data)** | SQLite / SQL, Microsoft Excel formulas, Python build scripts, CSV | Synthetic-data KPI baseline, 24 data-quality checks and dashboard handoff; **Power BI dashboard not included** |
 | **Analytics practice (separate repository)** | SQL, Microsoft Excel, Power BI | Foundational practice via the separate [OLA Ride Booking repository](https://github.com/shrashti-asati/OLA-Ride-Booking-Project) |
-| **Learning / roadmap** | Python, advanced SQL and BI | Planned development only; not claimed as completed in this portfolio |
+| **Learning / roadmap** | Power BI / DAX modelling, advanced SQL and Python for analytics | Planned development only; not claimed as completed in this portfolio |
 
 ## Project Gallery
 
@@ -252,7 +253,7 @@ The table separates evidence delivered in this repository from foundational prac
 
 | # | Project | Domain | Type / Status | Evidence Focus | Entry Point |
 |---|---|---|---|---|---|
-| 01 | **Aarohan Finance DPDP Readiness** | FinTech / NBFC / Data Protection | Simulated student BA case study — portfolio baseline; unapproved and not implemented | Regulatory mapping, requirements engineering, process design, traceability, UAT planning, transition documentation | [Open project](./aarohan-finance-dpdp-readiness/README.md) |
+| 01 | **Aarohan Finance DPDP Readiness** | FinTech / NBFC / Data Protection | Simulated student BA case study — portfolio baseline; unapproved and not implemented | Regulatory mapping, requirements engineering, process design, traceability, UAT planning, transition documentation, Phase A synthetic-data SQL + Excel analytics | [Open project](./Aarohan%20Finance%20DPDP%20Readiness/README.md) |
 
 ### Related Public Practice
 
@@ -268,7 +269,8 @@ The items below are **planned or pending**, not completed deliverables. They are
 |---|---|
 | Formalize a digital lending case study on loan-application drop-off and KYC friction, including requirements, process maps and KPI definitions | **Planned** — not yet published |
 | Develop a credit-risk monitoring case study covering portfolio indicators, delinquency/DPD and vintage concepts with properly sourced or synthetic data | **Planned** — not yet published |
-| Add independent SQL, Excel and Power BI analysis for suitable BA case studies, kept separate from the current non-analytical Aarohan scope | **Planned** — not started |
+| Build the Power BI dashboard for the Aarohan Phase A synthetic dataset (handoff, measures and suggested pages in `06_Analytics_Workstream/README.md`) | **Planned** — not yet built |
+| Add independent SQL, Excel and Power BI analysis for suitable BA case studies using synthetic or properly licensed data | **Planned** — not started |
 | Execute UAT in an authorized staging environment and record defects, retests and approvals for Aarohan only after legal/stakeholder review | **Pending** — not executed; requires authorization |
 | Add further reviewed BFSI, payments and credit-risk case studies using the same evidence labels and limitations | **Planned** |
 
@@ -300,34 +302,40 @@ The items below are **planned or pending**, not completed deliverables. They are
 | Disclosure Area | Status in This Repository |
 |---|---|
 | **Fictional entity and simulated evidence** | *Aarohan Finance Limited* and *Aarohan QuickLoan* are fictional. Stakeholders, workshops, discovery findings, process states and UAT scenarios are simulated for portfolio demonstration; no real client engagement is claimed. |
-| **Project baseline** | The case study is a portfolio baseline of 41 files. Legal and stakeholder review is pending; the RTM status is `Portfolio Baseline – Pending Stakeholder / Legal Review`. |
+| **Project baseline** | The case study contains 105 files (including `.gitignore`) across 13 workstream folders, including 54 Phase A synthetic-data analytics files. Legal and stakeholder review is pending; the RTM status is `Portfolio Baseline – Pending Stakeholder / Legal Review`. |
 | **Legal and regulatory status** | The regulatory snapshot is dated 17 December 2026. Thirteen legal questions (`LQ-01`–`LQ-13`) remain open for qualified review. Nothing here is a legal opinion, compliance certification or regulator submission. |
 | **UAT status** | 32 UAT cases are defined and **all 32 are `Not Executed`**. No defects are logged; no defect closure, business sign-off, legal sign-off or production readiness is evidenced. |
 | **Implementation status** | Workflows, controls, roadmaps, SOPs and architecture options are proposed and not implemented in a production environment. |
-| **Analytics exclusion** | SQL queries, Excel analytical workbooks, Power BI dashboards, synthetic raw datasets and KPI calculations are excluded from the Aarohan case study and reserved for future independent work. |
+| **Analytics scope** | Phase A analytics are included in `06_Analytics_Workstream/` on **100% synthetic / fictional data only** (dataset, SQL, Excel KPI workbook, outputs, scripts). The **Power BI dashboard is not included**. Simulated KPI results (e.g., 96.23% notice/consent coverage; 62.50% LSP gate pass) are scenario outputs, not evidence of any real lender's compliance or performance. |
 | **Approvals** | No real legal/compliance approval, business stakeholder sign-off, UAT approval, regulator submission or production authorization has been obtained. |
 | **Data, privacy and secrets** | No live customer data, real personal data, credentials or confidential material is included in the project files. |
-| **Licensing** | The case-study folder includes its own [CC-BY-4.0 LICENSE](./aarohan-finance-dpdp-readiness/LICENSE). No separate portfolio-level licence is asserted here. |
+| **Licensing** | The case-study folder includes its own [CC-BY-4.0 LICENSE](./Aarohan%20Finance%20DPDP%20Readiness/LICENSE). No separate portfolio-level licence is asserted here. |
 
-**Verification entry points:** [Requirements Traceability Matrix (CSV)](./aarohan-finance-dpdp-readiness/04-requirements-engineering/06-requirements-traceability-matrix.csv) · [UAT Test Register (CSV)](./aarohan-finance-dpdp-readiness/06-validation-and-uat/03-uat-test-cases-and-traceability.csv) · [Legal Review Questions](./aarohan-finance-dpdp-readiness/02-regulatory-and-domain-research/05-legal-review-and-unresolved-questions.md) · [Project QA and Completion Report](./aarohan-finance-dpdp-readiness/07-transition-and-delivery/05-project-qa-and-completion-report.md)
+**Verification entry points:** [Requirements Traceability Matrix (CSV)](./Aarohan%20Finance%20DPDP%20Readiness/04_RTM/requirements-traceability-matrix.csv) · [UAT Test Register (CSV)](./Aarohan%20Finance%20DPDP%20Readiness/07_UAT_and_Testing/03-uat-test-cases-and-traceability.csv) · [Legal Review Questions](./Aarohan%20Finance%20DPDP%20Readiness/08_Legal_and_Regulatory_Analysis/05-legal-review-and-unresolved-questions.md) · [Project QA and Completion Report](./Aarohan%20Finance%20DPDP%20Readiness/11_Case_Study/project-quality-review.md)
 
 ## Repository Structure
 
 ```text
 case-studies/
 ├── README.md                                      # Portfolio landing page (this file)
-└── aarohan-finance-dpdp-readiness/                # Featured BA case study (41 files total)
-    ├── README.md                                  # Project overview and suggested reading order
+└── Aarohan Finance DPDP Readiness/                # Featured BA case study (13 workstream folders; 105 files incl. .gitignore)
+    ├── README.md                                  # Project overview, structure and analytics status
+    ├── FILE_INVENTORY.md                          # Complete file inventory
     ├── LICENSE                                    # CC-BY-4.0 project licence
-    ├── .gitignore
-    ├── 01-initiation-and-governance/              # 7 files — charter, scope, RACI, BA plan, RAID, glossary, decisions
-    ├── 02-regulatory-and-domain-research/          # 5 files — DPDP/RBI/PMLA/CICRA alignment, source CSV, legal questions
-    ├── 03-business-discovery/                      # 4 files — interview guide, simulated findings, AS-IS, gap analysis
-    ├── 04-requirements-engineering/                # 6 files — BRD, FRD, NFRs, business rules, user stories, RTM CSV
-    ├── 05-solution-and-process-design/             # 6 files — TO-BE flows, RoPA, consent, retention, security, options
-    ├── 06-validation-and-uat/                      # 4 files — quality checklist, UAT plan, test cases CSV, defect template
-    ├── 07-transition-and-delivery/                 # 5 files — roadmap, handover, evaluation, interview guide, QA report
-    └── analytics-handoff/                          # 1 file — non-analytical scope boundary for future work
+    ├── .gitignore                                 # Excludes .pbix / databases; tracks Phase A synthetic SQL + Excel only
+    ├── 00_Stakeholder_Map_Problem_Statement/      # 10 files — charter, stakeholders, discovery, gap analysis, RACI CSV
+    ├── 01_BRD/                                    # 1 file — business requirements document
+    ├── 02_Process_Maps/                           # 2 files — AS-IS pain points and TO-BE process design
+    ├── 03_FRD/                                    # 3 files — FRD, NFRs, business rules catalogue
+    ├── 04_RTM/                                    # 1 file — requirements traceability matrix (CSV)
+    ├── 05_User_Stories/                           # 1 file — user stories and Gherkin acceptance criteria
+    ├── 06_Analytics_Workstream/                   # 54 files — Phase A synthetic dataset, SQL, Excel KPI workbook, outputs, scripts (Power BI dashboard not included)
+    ├── 07_UAT_and_Testing/                        # 6 files — quality checklist, UAT strategy, 32 test cases CSV, templates, coverage report
+    ├── 08_Legal_and_Regulatory_Analysis/          # 6 files — DPDP assessment, applicability, RBI alignment, source register CSV, legal questions
+    ├── 09_Solution_Design/                        # 5 files — RoPA, consent/rights, retention, vendor controls, solution options
+    ├── 10_Project_Governance_and_Readiness/       # 8 files — roadmap, scope, SOP model, BA approach, evaluation plan, RAID, glossary, decision log
+    ├── 11_Case_Study/                             # 3 files — overview, interview defence, project quality review
+    └── 12_Evidence/                               # 1 file — evidence README
 ```
 
-**Navigation note:** This root `README.md` is the portfolio landing page. The [project-level README](./aarohan-finance-dpdp-readiness/README.md) contains the case study's detailed sections and full reading order.
+**Navigation note:** This root `README.md` is the portfolio landing page. The [project-level README](./Aarohan%20Finance%20DPDP%20Readiness/README.md) contains the case study's detailed sections and full reading order.

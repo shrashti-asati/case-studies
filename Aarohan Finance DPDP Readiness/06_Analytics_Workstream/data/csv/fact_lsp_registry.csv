@@ -1,0 +1,9 @@
+lsp_id,snapshot_date,active_flag,dpa_status,dpa_signed_date,dpa_expiry_date,dla_reporting_evidence,published_details_current,published_details_updated_date,india_storage_attested,banned_mobile_permissions_requested,api_calls_last_30d,notes
+LSP-01,2026-12-15,1,VALID,2025-03-10,2027-03-09,VERIFIED,YES,2026-11-28,YES,0,12450,Compliant
+LSP-02,2026-12-15,1,VALID,2025-04-02,2027-04-01,VERIFIED,YES,2026-12-02,YES,0,9820,Compliant
+LSP-03,2026-12-15,1,VALID,2025-05-15,2027-05-14,VERIFIED,YES,2026-11-20,YES,0,7640,Compliant
+LSP-04,2026-12-15,1,VALID,2025-06-20,2027-06-19,VERIFIED,YES,2026-12-05,YES,0,6210,Compliant
+LSP-05,2026-12-15,1,VALID,2025-07-01,2027-06-30,VERIFIED,NO,2026-09-12,YES,0,5380,Published partner details stale (>7 days)
+LSP-06,2026-12-15,1,EXPIRED,2025-08-12,2026-10-31,VERIFIED,YES,2026-11-15,YES,0,4710,DPA expired 2026-10-31
+LSP-07,2026-12-15,1,VALID,2025-09-05,2027-09-04,PENDING,YES,2026-11-25,YES,0,3120,RE-submitted DLA reporting evidence pending verification
+LSP-08,2026-12-15,1,VALID,2025-10-18,2027-10-17,VERIFIED,YES,2026-12-08,YES,0,2870,Compliant

@@ -19,7 +19,7 @@ desktop.ini
 *.bak
 ~$*
 
-# Excluded Analytics Workbooks & Databases (Independent Student Execution)
+# Excluded Analytics Workbooks & Databases (base rule: keep .pbix / databases / non-synthetic files out of Git)
 *.sql
 *.xlsx
 *.xls
@@ -27,3 +27,12 @@ desktop.ini
 *.pbix
 *.sqlite
 *.db
+
+# Phase A Analytics deliverables explicitly tracked (DEC-09 / CHG-04) - 100% synthetic data only
+!06_Analytics_Workstream/sql/*.sql
+!06_Analytics_Workstream/data/*.xlsx
+!06_Analytics_Workstream/excel/*.xlsx
+
+# Python bytecode
+__pycache__/
+*.pyc

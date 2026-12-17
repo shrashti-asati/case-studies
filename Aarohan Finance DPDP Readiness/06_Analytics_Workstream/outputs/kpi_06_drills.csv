@@ -1,0 +1,3 @@
+drill_id,drill_date,scenario,cert_in_reportable,detection_to_cert_in_report_hours,cert_in_6h_status,detection_to_dpdp_intimation_hours,detection_to_dpdp_detailed_info_hours,dpdp_72h_status,overall_result,notes
+DR-01,2026-09-18,LSP webhook data exposure (simulated tabletop),1,3.5,MET,4.0,41.0,MET,PASS,CERT-In clock met; DPDP detailed information submitted within 41h
+DR-02,2026-11-20,Lost branch tablet with masked KYC cache (simulated tabletop),1,4.8,MET,5.5,64.5,MET,PASS,CERT-In clock met; DPDP detailed information submitted within 64.5h

@@ -36,7 +36,7 @@
 | `ASS-07` | Legacy LOS/LMS lack native purpose-granular consent receipts. | Justifies decoupled Privacy & Consent Layer (`DEC-02`). |
 | `ASS-08` | Emailed recovery CSVs and branch desktop PDF scans exist in AS-IS and must be eliminated pre-May 2027. | Addressed via `FR-15`, `FR-19`, `TR-04`. |
 | `ASS-09` | Underwriting uses semi-automated credit scoring models subject to RBI FREE-AI governance reference. | Logged in `FR-21` & `SOL-08` fairness/explainability checks. |
-| `ASS-10` | SQL, Excel, and Power BI analytics are excluded from this repository and executed independently later. | Documented separately via `09-student-analytics-workstream/01-student-analytics-scope-and-requirement-map.md`. |
+| `ASS-10` | Phase A SQL and Excel analytics are included in `06_Analytics_Workstream/` on **100% synthetic data only** (`DEC-09` / `CHG-04`); the Power BI dashboard is built separately by the portfolio owner. | Synthetic-only boundary preserves the no-real-PII position; simulated KPI results are scenario outputs, not real-lender performance. |
 
 ---
 
