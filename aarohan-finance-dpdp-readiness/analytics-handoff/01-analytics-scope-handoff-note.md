@@ -18,7 +18,7 @@ When executing the separate **Data & BI Analytics Track** independently, the por
 1. **Entity & Schema Alignment (`05-solution-and-process-design/02-personal-data-inventory-and-flows.md`):**
    - Model relational SQL tables representing `PDI-01`–`PDI-15` (Consent Receipts `SOL-01`, Loan Accounts/Legal Holds `SOL-04`, DSAR & Grievance Tickets `SOL-03`, and LSP Compliance Registry `SOL-06`) using anonymized/synthetic IDs only.
 2. **Business Rules Translated to SQL Logic (`04-requirements-engineering/04-business-rules-catalogue.md`):**
-   - Apply `BRL-12` (15-business-day target / 30-day hard SLA cap) to measure DSAR turnaround compliance.
+   - Apply `BRL-12` (15-business-day internal target and conditional RB-IOS 2026 escalation-risk threshold) to measure DSAR turnaround compliance.
    - Apply `BRL-09` & `BRL-11` (category-specific statutory retention periods and trigger dates, plus the proposed 180-day lead inactivity rule) to classify retention eligibility.
    - Apply `BRL-02` & `BRL-04` (purpose-level `P01`–`P04` grant vs. withdrawal events) to measure consent opt-in/withdrawal rates.
 3. **Executive Power BI / Excel Dashboard Alignment (`07-transition-and-delivery/03-post-implementation-evaluation-plan.md`):**

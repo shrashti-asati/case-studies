@@ -19,7 +19,7 @@
 
 ## 2. UAT Exit & Business Sign-Off Checklist *(For Future Execution)*
 
-- [ ] All 24 UAT test cases (`TC-01`–`TC-24`) executed in India staging (`ap-south-1`) *(Pending Execution)*.
-- [ ] 100% pass rate achieved on all Must-Have statutory scenarios (`BR-01`–`BR-09`) *(Pending Execution)*.
+- [ ] All 32 UAT test cases (`TC-01`–`TC-32`) executed in India staging (`ap-south-1`) *(Pending Execution)*.
+- [ ] 100% pass rate achieved on all Must-Have statutory scenarios (`BR-01`–`BR-09`, `BR-11`) *(Pending Execution)*.
 - [ ] Zero open Sev-1 or Sev-2 defects *(Pending Execution)*.
-- [ ] Provisional DPO (`STK-02`), Legal Counsel (`STK-03`), CISO (`STK-04`), Head of Lending Ops (`STK-07`), and GRO (`STK-08`) formal approvals recorded *(Not Executed)*.
+- [ ] Privacy / Data Processing Contact (DPO only if applicable), Legal Counsel (`STK-03`), CISO (`STK-04`), Head of Lending Ops (`STK-07`), and GRO (`STK-08`) formal approvals recorded *(Not Executed)*.

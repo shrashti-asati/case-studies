@@ -9,7 +9,7 @@
 ## 1. Strategic Project Objectives
 
 1. **Regulatory Reconciliation:** Harmonize DPDP Act 2023 / Rules 2025 with RBI Digital Lending Directions 2025, PMLA 2002, CICRA 2005, CERT-In six-hour reporting for specified incidents and RBI Ombudsman escalation conditions under RB-IOS 2026 ahead of **13 May 2027**.
-2. **Current-State Discovery & Gap Diagnosis:** Document simulated AS-IS data flows across *Aarohan QuickLoan*, web portal, LOS/LMS, CRM, and LSPs to isolate root causes and compliance gaps (`GAP-01`–`GAP-12`).
+2. **Current-State Discovery & Gap Diagnosis:** Document simulated AS-IS data flows across *Aarohan QuickLoan*, web portal, LOS/LMS, CRM, and LSPs to isolate root causes and compliance gaps (`GAP-01`–`GAP-13`).
 3. **Requirements Engineering:** Specify testable, atomic, prioritized BRD, FRD, NFRs, Business Rules, User Stories, and a 100% linked RTM (`04-requirements-engineering/`).
 4. **Target Process & Solution Design:** Architect TO-BE workflows, Personal Data Inventory (RoPA), Consent & Rights lifecycle, category-based statutory retention and legal-hold specifications, vendor/security controls, and build-vs-buy options (`05-solution-and-process-design/`).
 5. **Validation & Transition Planning:** Deliver RADD quality checks, UAT strategy & test register (plan only), phased roadmap to May 2027, SOP/training handover, and analytics handoff (`06-*`, `07-*`, `analytics-handoff/`).

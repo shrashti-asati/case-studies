@@ -13,9 +13,9 @@
 
 | KPI ID | Evaluation Metric | Linked `BR-*` | Target Post-Go-Live Benchmark | Owner |
 |---|---|---|---|---|
-| `KPI-01` | **Rule 3 Notice & Consent Receipt Coverage** (% onboarding flows with valid `consent_id` & `notice_version_id`) | `BR-01`, `BR-02` | 100% of new digital/branch applications | `STK-02` |
+| `KPI-01` | **Rule 3 Notice & Consent Receipt Coverage** (% onboarding flows with valid `consent_id` & `notice_version_id`) | `BR-01`, `BR-02` | 100% of applicable notices for new digital/branch processing; consent receipts counted only for consent-backed purposes | `STK-02` |
 | `KPI-02` | **Opt-Out Propagation Latency** (borrower withdrawal to CRM & LSP webhook acknowledgement) | `BR-02` | <=60 seconds (99% of events) | `STK-05` |
-| `KPI-03` | **DSAR & Grievance SLA Adherence** (% closed within 15-day target & <=30-day hard ceiling) | `BR-04`, `BR-05` | 100% <=30d; >=90% <=15d | `STK-08` |
+| `KPI-03` | **DSAR & Grievance SLA Adherence** (% closed within 15-business-day internal target and separately tracked applicable DPDP/RB-IOS timelines) | `BR-04`, `BR-05` | >=90% within 15-business-day internal target; statutory/escalation measures segmented by applicable regime | `STK-08` |
 | `KPI-04` | **Statutory Retention Integrity** (premature deletion of legally retained records; timely purge after approved retention expiry; lead purge per approved policy) | `BR-06` | 0 premature PMLA deletions | `STK-03` |
 | `KPI-05` | **Pre-Persistence `<18` Gate Effectiveness** (minor PII rows written to CRM/LOS) | `BR-03` | 0 minor PII records stored | `STK-07` |
-| `KPI-06` | **LSP Gate & Breach Drill Readiness** (% active LSPs with valid DPA+CIMS; tabletop drill <=6h/72h) | `BR-08`, `BR-09` | 100% valid LSPs; drill pass | `STK-04`, `STK-10` |
+| `KPI-06` | **LSP Gate & Breach Drill Readiness** (% active LSPs with valid DPA and evidence of required RE DLA reporting/current published details; tabletop drill <=6h/72h) | `BR-08`, `BR-09` | 100% valid LSPs; drill pass | `STK-04`, `STK-10` |

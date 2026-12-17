@@ -12,13 +12,13 @@
 |---|---|---|---|---|---|---|
 | `RSK-01` | Regulatory | **PMLA/CICRA vs. DPDP Erasure Conflict:** Deleting KYC/loan/credit files on borrower erasure violates PMLA / NBFC KYC & CICRA mandates. | H | Crit | Implement `LEGAL_HOLD_ARCHIVE` (`BRL-09`, `BRL-10`) retaining statutory KYC/CICRA data while purging optional marketing/telemetry data. | `STK-02` / `STK-03` |
 | `RSK-02` | Schedule | **5-Month Runway to 13 May 2027:** Delayed build misses DPDP Phase III compliance date. | H | Crit | Recommend Hybrid CMP + custom NBFC orchestrator (`DEC-02`) and prioritize Must-Haves (`TR-01`). | `STK-01` / `STK-05` |
-| `RSK-03` | Third-Party | **LSP / DLA Non-Compliance:** LSPs scrape phone resources or fail to honour consent withdrawal webhooks. | H | H | Enforce RBI Digital Lending Ch. IV API checks, CIMS ID validation, and DPA addenda (`FR-18`, `BRL-15`). | `STK-10` / `STK-03` |
-| `RSK-04` | Security | **Incomplete Breach Telemetry:** 90-day SIEM logs fail Rule 6(1)(e)/8(3) 1-yr floor and impair 6h/72h reporting. | M | Crit | Expand immutable SIEM & consent log retention to >=365 days and deploy dual-clock playbook (`FR-16`, `FR-17`). | `STK-04` |
+| `RSK-03` | Third-Party | **LSP / DLA Non-Compliance:** LSPs scrape phone resources or fail to honour consent withdrawal webhooks. | H | H | Enforce RBI Digital Lending Ch. IV API checks, RE DLA reporting-evidence validation, and DPA addenda (`FR-18`, `BRL-15`). | `STK-10` / `STK-03` |
+| `RSK-04` | Security | **Incomplete Breach Telemetry:** 90-day SIEM retention may be insufficient for the specifically scoped one-year Rule 6(1)(e) / Rule 8(3) categories and purposes and impair 6h/72h reporting. | M | Crit | Expand immutable SIEM & consent log retention to one year for the specifically scoped Rule 6(1)(e) / Rule 8(3) data and purposes and deploy dual-clock playbook (`FR-16`, `FR-17`). | `STK-04` |
 | `RSK-05` | Regulatory | **Future SDF Notification:** Central Government later notifies AFL or NBFCs as Significant Data Fiduciaries (`Sec. 10`). | M | H | Build SDF-ready hooks (DPIA, FREE-AI explainability log, DPO visibility, audit export) upfront (`DEC-04`). | `STK-02` |
 | `RSK-06` | Business | **Onboarding Drop-Off:** Layered Rule 3 notices slow *Aarohan QuickLoan* conversions. | M | M | Keep mandatory vs. optional toggles cleanly separated in progressive plain-language UI (`SR-01`). | `STK-07` |
 | `RSK-07` | Legacy Data | **Pre-May 2027 Unverified Leads:** ~180k inactive CRM leads lack notice/consent receipts (`ISS-01`). | H | H | Execute pre-cutover CRM audit, purge >3-yr unconsented leads, and run Sec. 5(2) notice campaign (`TR-02`, `TR-03`). | `STK-02` / `STK-07` |
-| `RSK-08` | Legal | **Unresolved Legal Interpretations:** Ambiguity on Sec. 6 vs. Sec. 7 basis or Rule 4 CM schema version. | M | M | Track formally in `LQ-01`–`LQ-12` (`02-05`) for counsel resolution prior to build freeze. | `STK-03` |
-| `RSK-09` | Operational | **Dual-SLA Breach (30d RBI vs. 90d DPDP):** Support defaults to 90 days, triggering RBI Ombudsman complaints. | M | H | Enforce single harmonized SLA of 15 business days target / 30 calendar days hard cap (`DEC-03`, `BRL-12`). | `STK-08` |
+| `RSK-08` | Legal | **Unresolved Legal Interpretations:** Ambiguity on Sec. 6 vs. Sec. 7 basis or Rule 4 CM schema version. | M | M | Track formally in `LQ-01`–`LQ-13` (`02-05`) for counsel resolution prior to build freeze. | `STK-03` |
+| `RSK-09` | Operational | **Dual-SLA Breach (30d RBI vs. 90d DPDP):** Support defaults to 90 days, triggering RBI Ombudsman complaints. | M | H | Enforce 15-business-day internal target plus separately configured DPDP and conditional RB-IOS clocks (`DEC-03`, `BRL-12`). | `STK-08` |
 | `RSK-10` | Regulatory | **Accidental Minor (<18) Ingestion:** Under-18 applicant data stored in CRM before underwriting rejection. | L | H | Enforce pre-persistence `<18` DOB/PAN age gate rejecting prior to DB write (`BRL-14`, `FR-06`). | `STK-07` |
 
 ---
@@ -49,9 +49,9 @@
 | `ISS-03` | Issue | Branch staff email scanned KYC PDFs and save local desktop copies. | Branch DLP + direct V-CIP/DMS upload (`FR-15`). |
 | `ISS-04` | Issue | *Aarohan QuickLoan* uses a bundled 14-page English T&C PDF instead of Rule 3 notice. | Standalone multilingual Rule 3 UI (`FR-01`). |
 | `ISS-05` | Issue | Rights & grievances tracked manually in shared Excel/email taking 18–45 days. | Unified Rights & GRO Portal (`FR-09`). |
-| `DEP-01` | Dependency | Legal Counsel sign-off on `LQ-01`–`LQ-12` prior to build freeze. | Required Jan 2027 (`STK-03`). |
+| `DEP-01` | Dependency | Legal Counsel sign-off on `LQ-01`–`LQ-13` prior to build freeze. | Required Jan 2027 (`STK-03`). |
 | `DEP-02` | Dependency | DPBI/industry Consent Manager Rule 4 JSON schema stability (effective Nov 2026). | Modular Adapter `SOL-02` (`DEC-02`). |
 | `DEP-03` | Dependency | Core LOS/LMS vendor API patch for `consent_receipt_id` and `LEGAL_HOLD` flags. | Early vendor engagement in Jan 2027. |
-| `DEP-04` | Dependency | SIEM storage upgrade from 90 days to >=365 days (`Rule 6(1)(e)` / `8(3)`). | Infra sizing in Phase 2 (`STK-04`). |
+| `DEP-04` | Dependency | SIEM storage upgrade from 90 days to one year for the specifically scoped Rule 6(1)(e) / Rule 8(3) data and purposes (`Rule 6(1)(e)` / `8(3)`). | Infra sizing in Phase 2 (`STK-04`). |
 | `DEP-05` | Dependency | Legal & linguistic validation of 4 Day-1 notice languages. | Parallel track in Phase 1. |
-| `DEP-06` | Dependency | Completion of LSP CIMS DLA verification & DPA execution. | Go-live gate for `SOL-06`. |
+| `DEP-06` | Dependency | Completion of LSP RE DLA reporting-evidence verification & DPA execution. | Go-live gate for `SOL-06`. |

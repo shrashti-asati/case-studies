@@ -7,7 +7,7 @@
 
 ---
 
-## 1. Hybrid BABOK® v3 Methodology
+## 1. BABOK® v3-Informed Hybrid BA Approach
 
 Given the hard statutory deadline (**13 May 2027**) and iterative digital delivery across *Aarohan QuickLoan* and backend services, this programme applies a **Hybrid BA Approach**:
 - **Baselined Governance Spine:** Regulatory controls (`REG-*`), BRD, Business Rules, and the RTM are formally baselined and change-controlled for auditability.
@@ -32,8 +32,8 @@ Given the hard statutory deadline (**13 May 2027**) and iterative digital delive
 | Stakeholder Group | Objective | Channel | Cadence | Owner |
 |---|---|---|---|---|
 | Steering (`STK-01`, `STK-12`) | Gate readiness, option sign-off (`DEC-02`), risk posture | Steering Memo / Deck | Monthly | BA Lead / `STK-02` |
-| Legal & Privacy (`STK-02`, `STK-03`) | Close `LQ-01`–`LQ-12`, validate notices, retention schedule and CICRA reporting lawful basis | Legal-BA Clinic | Weekly | BA Lead |
+| Legal & Privacy (`STK-02`, `STK-03`) | Close `LQ-01`–`LQ-13`, validate notices, retention schedule and CICRA reporting lawful basis | Legal-BA Clinic | Weekly | BA Lead |
 | IT, CISO & Architect (`STK-04`–`06`) | API architecture, Rule 6 security, 1-yr logs, 6h/72h breach SOAR | Architecture Sync | Bi-weekly | Architect / BA Lead |
-| Lending Ops & GRO (`STK-07`, `STK-08`) | Validate TO-BE SOPs, V-CIP flow, 30-day grievance SLAs | Process Walkthrough | Bi-weekly | Business Analyst |
-| External LSPs/Vendors (`STK-10`) | Consent-token API spec, CIMS DLA check, DPA addenda | Vendor Circular & Q&A | Milestone | Vendor Mgmt / Legal |
+| Lending Ops & GRO (`STK-07`, `STK-08`) | Validate TO-BE SOPs, V-CIP flow, internal service target and applicable statutory / escalation clocks | Process Walkthrough | Bi-weekly | Business Analyst |
+| External LSPs/Vendors (`STK-10`) | Consent-token API spec, RE DLA reporting-evidence check, DPA addenda | Vendor Circular & Q&A | Milestone | Vendor Mgmt / Legal |
 | QA & UAT (`STK-09`) | RTM walkthrough, Gherkin clarity, UAT readiness | Test Readiness Sync | Weekly (Pre-UAT) | BA Lead / QA Lead |
